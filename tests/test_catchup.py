@@ -10,7 +10,7 @@ from __future__ import annotations
 
 import hashlib
 import shutil
-from datetime import timedelta
+from datetime import date, timedelta
 from pathlib import Path
 
 import pandas as pd
@@ -24,9 +24,16 @@ LIVE = ["pv_v3", "pv_orig", "fav_ml", "sharp_split", "fade_public"]
 
 
 @pytest.fixture
-def catchup_root(tmp_root):
+def catchup_root(tmp_root, monkeypatch):
     """`tmp_root` plus the REAL config/health.yaml, so these exercise the
-    `void_pass_reasons` list that actually ships."""
+    `void_pass_reasons` list that actually ships.
+
+    The clock is pinned: the fixtures below use fixed 2026-09-29 rows, and the
+    default window floors at `today - max_lookback_days`, so against the real
+    clock those rows age out of the window and these tests fail on a date
+    nobody touched (it did, from 2026-11-13).
+    """
+    monkeypatch.setattr(catchup, "today_et", lambda: date(2026, 10, 5))
     shutil.copy(REPO / "config" / "health.yaml", tmp_root / "config" / "health.yaml")
     # The ncaabase arm reads its own config; without it `catchup --sport
     # ncaabase` exits before the behaviour under test.
@@ -439,9 +446,13 @@ def test_ncaabase_grade_is_not_season_gated(catchup_root, monkeypatch):
     `grade` refreshes any date that still carries an unsettled game, in any
     month — out of season it is quiet only while nothing is left unsettled.
     """
+    from panthera_mvp import doctor
     from panthera_mvp.ncaabase import pipeline as nb
     from panthera_mvp.ncaabase import store as nb_store
 
+    # This test is relative to the real clock (the ncaabase arm reads its own
+    # "today"), so undo the fixture's pinned date.
+    monkeypatch.setattr(catchup, "today_et", doctor.today_et)
     # Inside `grade.lookback_days` (3) and already started, so the date is
     # unsettled business today whatever today is; October is out of season.
     yesterday = str(catchup.today_et() - timedelta(days=1))
