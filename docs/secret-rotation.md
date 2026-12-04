@@ -292,7 +292,7 @@ here, which is not the same as none having happened.
 
 | Date | Secret | Why |
 |---|---|---|
-| | | |
+| 2026-12-04 | `ODDS_API_KEY` | Precaution for a possible, not demonstrated, disclosure: two pre-fix failed runs (below) predate the fix in #72. Regenerated at the provider and the repo Actions secret replaced at 20:52Z. Verified by NCAAF Strategy run 47423238306 (`task: prep`, `dry_run: false`): `12 events; credits used=3 remaining=497`. |
 
 ## Deleted-runs log
 
@@ -301,4 +301,5 @@ a public log, so the record of the deletion survives the evidence.
 
 | Date | Workflow | Run id | Why |
 |---|---|---|---|
-| | | | |
+| 2026-12-04 | MVP Morning Run | 31119563595 | Failed 2026-08-06 before the #72 fix; 0 steps recorded, so no disclosure was shown. Deleted after the key was rotated. |
+| 2026-12-04 | MVP Midday Check | 31124650946 | Failed 2026-08-06 before the #72 fix (workflow retired 2026-08-19, it held the key); 0 steps recorded. Deleted after the key was rotated. |
