@@ -292,7 +292,7 @@ here, which is not the same as none having happened.
 
 | Date | Secret | Why |
 |---|---|---|
-| | | |
+| 2026-12-04 | `ODDS_API_KEY` | Precaution against a possible, not demonstrated, disclosure from two pre-fix failed runs (see the deleted-runs log; fix is #72). The owner regenerated the key at the provider and replaced the repo Actions secret at 20:52Z (owner-attested: the owner did both steps, no agent saw the provider console; ClickUp task 86e3rjrhg). The regeneration time was not recorded. The Actions run list shows no run started between 20:38:18Z and the 20:53:50Z MVP Pregame Run, so no run fell into the gap between regeneration and the swap; that Pregame run, after the swap, succeeded. Preconditions: #72 merged 2026-10-16, and scheduled NCAAF Strategy runs from `main` were green on 2026-12-04 (for example run 47420608888, 20:38Z). Verified by [run 47423238306](https://github.com/gitchrisqueen/panthera/actions/runs/47423238306), manually dispatched, started 20:54Z, `task: prep`, `dry_run: false`: the line `[ncaaf snapshot] 12 events; credits used=3 remaining=497` printed, and a new `ncaaf_open` row (20:55:01Z) is in `data/odds/credit_log.csv` on branch `data` (commit a30a63b0). The old key was not tested separately after regeneration. |
 
 ## Deleted-runs log
 
@@ -301,4 +301,7 @@ a public log, so the record of the deletion survives the evidence.
 
 | Date | Workflow | Run id | Why |
 |---|---|---|---|
-| | | | |
+| 2026-12-04 | MVP Morning Run | 31119563595 | Pre-fix run from 2026-08-06 that did not succeed; per #72 its job was cancelled with 0 steps (steps were not re-read before deletion). Deleted by the owner after the rotation, to match the other pre-fix odds-calling runs, not because a disclosure was seen. |
+| 2026-12-04 | MVP Midday Check | 31124650946 | Same as above: per #72 its job was cancelled with 0 steps (not re-read before deletion). The workflow (`mvp-midday.yml`, retired 2026-08-19) referenced `ODDS_API_KEY`. |
+
+Order exception: the ids were first recorded in ClickUp task 86e3rjrhg before the deletion, so the record-before-delete rule was met there, not in this file; these rows were written after. Both ids returned 404 from the Actions API on 2026-12-04 after the deletion; the deletion time is not independently recorded. The set is the two runs named in #72. The enumeration loop in the one-time-action section above was not re-run at deletion time, so completeness rests on #72's list alone. The rows were written by an agent in a T3 session at the owner's direction; the owner did the rotation and the deletions.
