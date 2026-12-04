@@ -1,6 +1,6 @@
 # Panthera Running Ledger
 
-Updated: 2026-12-03T20:55:29Z · Flat stakes (per strategy YAML) · All picks are paper trades.
+Updated: 2026-12-04T14:37:53Z · Flat stakes (per strategy YAML) · All picks are paper trades.
 
 **How to read this report.** Every strategy here is a paper-traded hypothesis
 with its own pre-registered evaluation criteria (declared in its YAML at
