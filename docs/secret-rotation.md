@@ -292,7 +292,7 @@ here, which is not the same as none having happened.
 
 | Date | Secret | Why |
 |---|---|---|
-| 2026-12-04 | `ODDS_API_KEY` | Precaution for a possible, not demonstrated, disclosure: two pre-fix failed runs (below) predate the fix in #72. Regenerated at the provider and the repo Actions secret replaced at 20:52Z. Verified by NCAAF Strategy run 47423238306 (`task: prep`, `dry_run: false`): `12 events; credits used=3 remaining=497`. |
+| 2026-12-04 | `ODDS_API_KEY` | Precaution against a possible, not demonstrated, disclosure from two pre-fix failed runs (see the deleted-runs log; fix is #72). The owner regenerated the key at the provider (owner-attested, ClickUp task 86e3rjrhg) and replaced the repo Actions secret at 20:52Z. Preconditions: #72 merged 2026-10-16, and scheduled NCAAF Strategy runs from `main` were green that day (for example run 47420608888, 20:38Z). Verified by [run 47423238306](https://github.com/gitchrisqueen/panthera/actions/runs/47423238306), manually dispatched, started 20:54Z, `task: prep`, `dry_run: false`: the `[ncaaf snapshot] ... credits used=...` line printed, and a new `ncaaf_open` row (20:55:01Z) is in `data/odds/credit_log.csv` on branch `data` (commit a30a63b0). The old key was not tested separately after regeneration. |
 
 ## Deleted-runs log
 
@@ -301,5 +301,7 @@ a public log, so the record of the deletion survives the evidence.
 
 | Date | Workflow | Run id | Why |
 |---|---|---|---|
-| 2026-12-04 | MVP Morning Run | 31119563595 | Failed 2026-08-06 before the #72 fix; 0 steps recorded, so no disclosure was shown. Deleted after the key was rotated. |
-| 2026-12-04 | MVP Midday Check | 31124650946 | Failed 2026-08-06 before the #72 fix (workflow retired 2026-08-19, it held the key); 0 steps recorded. Deleted after the key was rotated. |
+| 2026-12-04 | MVP Morning Run | 31119563595 | Pre-fix run from 2026-08-06 that did not succeed; per #72 its job was cancelled with 0 steps (steps were not re-read before deletion). Deleted by the owner after the rotation, to match the other pre-fix odds-calling runs, not because a disclosure was seen. |
+| 2026-12-04 | MVP Midday Check | 31124650946 | Same as above. The workflow (`mvp-midday.yml`, retired 2026-08-19) referenced `ODDS_API_KEY`. |
+
+Order exception: the ids were first recorded in ClickUp task 86e3rjrhg before the deletion, so the record-before-delete rule was met there, not in this file; these rows were written after. Both ids returned 404 from the Actions API on 2026-12-04 after the deletion; the deletion time is not independently recorded. The set is the two runs named in #72, and completeness rests on the enumeration loop in the one-time-action section above. The rows were written by an agent in a T3 session at the owner's direction; the owner did the rotation and the deletions.
