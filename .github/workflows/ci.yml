@@ -12,17 +12,12 @@ on:
       - "**/*.md"
       - "docs/**"
       - "LICENSE"
+  # No paths filter on pull_request: "test" must report on every PR so it can
+  # be a required check (a path-filtered required check stays pending forever).
   pull_request:
     branches:
       - main
       - dev
-    paths-ignore:
-      - "data/**"
-      - "reports/**"
-      - "badges/**"
-      - "**/*.md"
-      - "docs/**"
-      - "LICENSE"
   workflow_dispatch:
 
 permissions:
