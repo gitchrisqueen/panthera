@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "lumify": {
+      "type": "http",
+      "url": "https://lumify.ai/mcp",
+      "headersHelper": "scripts/lumify-mcp-headers.sh"
+    }
+  }
+}
