@@ -1,6 +1,6 @@
 # NCAAF strategies
 
-_Generated 2026-12-04T21:38:37Z by `panthera-mvp ncaaf report` from `data/ncaaf/tickets/`. Do not edit._
+_Generated 2026-12-05T13:17:36Z by `panthera-mvp ncaaf report` from `data/ncaaf/tickets/`. Do not edit._
 
 Paper trades only: flat stakes, no real money. Intake record and the author's answers: `docs/strategy-intake/`.
 
@@ -16,12 +16,12 @@ Paper trades only: flat stakes, no real money. Intake record and the author's an
 
 **In lineage:**
 
-- Tickets: 10 (2-7-0 W-L-P, 1 pending)
-- Staked $900, profit $+508.34, ROI +56.5%
+- Tickets: 10 (2-8-0 W-L-P, 0 pending)
+- Staked $1,000, profit $+408.34, ROI +40.8%
 
 | Date | Legs | Price | Status | Profit |
 |---|---|---|---|---|
-| 2026-12-04 | Boise State Broncos -17.5 (pending)<br>Over 62 (pending)<br>New Mexico Lobos -9 (pending) | +612 | pending |  |
+| 2026-12-04 | Boise State Broncos -17.5 (loss)<br>Over 62 (win)<br>New Mexico Lobos -9 (loss) | +612 | loss | $-100.00 |
 | 2026-11-27 | Memphis Tigers -19 (loss)<br>Mississippi State Bulldogs +18 (loss)<br>Tulsa Golden Hurricane +1 (loss) | +587 | loss | $-100.00 |
 | 2026-11-21 | Tennessee Tech Golden Eagles +31.5 (win)<br>Liberty Flames -17.5 (win)<br>Tulsa Golden Hurricane -22.5 (win) | +618 | win | $+618.33 |
 | 2026-11-20 | Toledo Rockets -16 (win)<br>Oregon Ducks -17.5 (win)<br>Air Force Falcons -21.5 (win) | +590 | win | $+590.01 |
@@ -36,14 +36,14 @@ Paper trades only: flat stakes, no real money. Intake record and the author's an
 
 Every qualifying leg as a $100 straight bet at its best-available price (break-even 52.4% at -110). Descriptive: the strategy's bet is still the ticket.
 
-- Singles: 152 (69-79-1 W-L-P, 3 pending)
-- Staked $14,900, profit $-1,645.86, ROI -11.1%
+- Singles: 152 (70-81-1 W-L-P, 0 pending)
+- Staked $15,200, profit $-1,754.95, ROI -11.6%
 
 | Date | Pick | Matchup | Price | Signals | Result | P/L |
 |---|---|---|---|---|---|---|
-| 2026-12-04 | New Mexico Lobos -9 | North Dakota State Bison @ New Mexico Lobos | -112 | S1 | pending |  |
-| 2026-12-04 | Over 62 | Texas Tech Red Raiders @ Utah Utes | -110 | S2 | pending |  |
-| 2026-12-04 | Boise State Broncos -17.5 | San Diego State Aztecs @ Boise State Broncos | -103 | S1+S6 | pending |  |
+| 2026-12-04 | New Mexico Lobos -9 | North Dakota State Bison @ New Mexico Lobos | -112 | S1 | loss | $-100.00 |
+| 2026-12-04 | Over 62 | Texas Tech Red Raiders @ Utah Utes | -110 | S2 | win | $+90.91 |
+| 2026-12-04 | Boise State Broncos -17.5 | San Diego State Aztecs @ Boise State Broncos | -103 | S1+S6 | loss | $-100.00 |
 | 2026-11-27 | Texas Longhorns -11 | Texas Longhorns @ Texas A&M Aggies | -110 | S1 | loss | $-100.00 |
 | 2026-11-27 | Wisconsin Badgers -8.5 | Minnesota Golden Gophers @ Wisconsin Badgers | -109 | S1 | win | $+91.74 |
 | 2026-11-27 | New Mexico Lobos -6.5 | Air Force Falcons @ New Mexico Lobos | -114 | S6 | win | $+87.72 |
@@ -78,12 +78,12 @@ Every leg the engine found qualifying, on the ticket or not, graded at its best-
 
 | Signal | Legs | W-L-P | Win % | vs 52.4% |
 |---|---|---|---|---|
-| S1 | 55 | 26-27-0 | 49.1% | +1.4 pts |
-| S2 | 25 | 10-14-0 | 41.7% | -6.0 pts |
+| S1 | 55 | 26-29-0 | 47.3% | -0.3 pts |
+| S2 | 25 | 11-14-0 | 44.0% | -3.6 pts |
 | S3 | 4 | 2-2-0 | 50.0% | +2.4 pts |
 | S4 | 10 | 8-2-0 | 80.0% | +32.4 pts |
 | S5 | 6 | 3-3-0 | 50.0% | +2.4 pts |
-| S6 | 71 | 31-38-1 | 44.9% | -2.7 pts |
+| S6 | 71 | 31-39-1 | 44.3% | -3.3 pts |
 
 ### Decisions
 
@@ -118,13 +118,13 @@ no_ticket: 13, ticket: 10, skip: 6
 
 **In lineage:**
 
-- Bets: 37 (16-18-1 W-L-P, 2 pending)
-- Staked $3,500, profit $-332.99, ROI -9.5%
+- Bets: 37 (16-20-1 W-L-P, 0 pending)
+- Staked $3,700, profit $-532.99, ROI -14.4%
 
 | Date | Legs | Price | Status | Profit |
 |---|---|---|---|---|
-| 2026-12-04 | Boise State Broncos -17.5 (pending) | -103 | pending |  |
-| 2026-12-04 | Liberty Flames -11 (pending) | -112 | pending |  |
+| 2026-12-04 | Boise State Broncos -17.5 (loss) | -103 | loss | $-100.00 |
+| 2026-12-04 | Liberty Flames -11 (loss) | -112 | loss | $-100.00 |
 | 2026-11-28 | Miami Hurricanes -24 (win) | -115 | win | $+86.96 |
 | 2026-11-28 | Jacksonville State Gamecocks +3 (win) | -105 | win | $+95.24 |
 | 2026-11-28 | SMU Mustangs -7 (loss) | -110 | loss | $-100.00 |
@@ -165,13 +165,13 @@ no_ticket: 13, ticket: 10, skip: 6
 
 Every qualifying leg as a $100 straight bet at its best-available price (break-even 52.4% at -110). Includes legs the daily cap or the price floor kept off the placed bets above.
 
-- Singles: 97 (47-45-3 W-L-P, 2 pending)
-- Staked $9,500, profit $-223.42, ROI -2.4%
+- Singles: 97 (47-47-3 W-L-P, 0 pending)
+- Staked $9,700, profit $-423.42, ROI -4.4%
 
 | Date | Pick | Matchup | Price | Signals | Result | P/L |
 |---|---|---|---|---|---|---|
-| 2026-12-04 | Boise State Broncos -17.5 | San Diego State Aztecs @ Boise State Broncos | -103 | S6 | pending |  |
-| 2026-12-04 | Liberty Flames -11 | Jacksonville State Gamecocks @ Liberty Flames | -112 | S6 | pending |  |
+| 2026-12-04 | Boise State Broncos -17.5 | San Diego State Aztecs @ Boise State Broncos | -103 | S6 | loss | $-100.00 |
+| 2026-12-04 | Liberty Flames -11 | Jacksonville State Gamecocks @ Liberty Flames | -112 | S6 | loss | $-100.00 |
 | 2026-11-28 | Hawai'i Rainbow Warriors -13.5 | Sacramento State Hornets @ Hawai'i Rainbow Warriors | -104 | S6 | loss | $-100.00 |
 | 2026-11-28 | Arizona Wildcats -8.5 | Arizona State Sun Devils @ Arizona Wildcats | -110 | S6 | win | $+90.91 |
 | 2026-11-28 | Alabama Crimson Tide -14 | Auburn Tigers @ Alabama Crimson Tide | -106 | S6 | loss | $-100.00 |
@@ -208,7 +208,7 @@ Every leg the engine found qualifying, on the ticket or not, graded at its best-
 | Signal | Legs | W-L-P | Win % | vs 52.4% |
 |---|---|---|---|---|
 | S5 | 4 | 2-1-1 | 66.7% | +19.0 pts |
-| S6 | 93 | 45-44-2 | 50.6% | +2.9 pts |
+| S6 | 93 | 45-46-2 | 49.5% | +1.8 pts |
 
 ### Decisions
 
