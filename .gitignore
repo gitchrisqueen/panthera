@@ -70,3 +70,6 @@ typings/
 
 # Local worktree of the bot `data` branch (scripts/ci/data_branch.sh)
 /.databranch/
+
+# Claude Code worktrees (subagent and --worktree checkouts): local only, never tracked.
+.claude/worktrees/
