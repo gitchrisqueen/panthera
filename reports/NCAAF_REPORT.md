@@ -1,6 +1,6 @@
 # NCAAF strategies
 
-_Generated 2026-12-12T15:39:08Z by `panthera-mvp ncaaf report` from `data/ncaaf/tickets/`. Do not edit._
+_Generated 2026-12-13T13:19:16Z by `panthera-mvp ncaaf report` from `data/ncaaf/tickets/`. Do not edit._
 
 Paper trades only: flat stakes, no real money. Intake record and the author's answers: `docs/strategy-intake/`.
 
@@ -36,12 +36,12 @@ Paper trades only: flat stakes, no real money. Intake record and the author's an
 
 Every qualifying leg as a $100 straight bet at its best-available price (break-even 52.4% at -110). Descriptive: the strategy's bet is still the ticket.
 
-- Singles: 153 (70-81-1 W-L-P, 1 pending)
-- Staked $15,200, profit $-1,754.95, ROI -11.6%
+- Singles: 153 (70-82-1 W-L-P, 0 pending)
+- Staked $15,300, profit $-1,854.95, ROI -12.1%
 
 | Date | Pick | Matchup | Price | Signals | Result | P/L |
 |---|---|---|---|---|---|---|
-| 2026-12-12 | Navy Midshipmen -2.5 | Navy Midshipmen @ Army Black Knights | -122 | S1 | pending |  |
+| 2026-12-12 | Navy Midshipmen -2.5 | Navy Midshipmen @ Army Black Knights | -122 | S1 | loss | $-100.00 |
 | 2026-12-04 | New Mexico Lobos -9 | North Dakota State Bison @ New Mexico Lobos | -112 | S1 | loss | $-100.00 |
 | 2026-12-04 | Over 62 | Texas Tech Red Raiders @ Utah Utes | -110 | S2 | win | $+90.91 |
 | 2026-12-04 | Boise State Broncos -17.5 | San Diego State Aztecs @ Boise State Broncos | -103 | S1+S6 | loss | $-100.00 |
@@ -78,7 +78,7 @@ Every leg the engine found qualifying, on the ticket or not, graded at its best-
 
 | Signal | Legs | W-L-P | Win % | vs 52.4% |
 |---|---|---|---|---|
-| S1 | 56 | 26-29-0 | 47.3% | -0.3 pts |
+| S1 | 56 | 26-30-0 | 46.4% | -1.2 pts |
 | S2 | 25 | 11-14-0 | 44.0% | -3.6 pts |
 | S3 | 4 | 2-2-0 | 50.0% | +2.4 pts |
 | S4 | 10 | 8-2-0 | 80.0% | +32.4 pts |
