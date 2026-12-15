@@ -1,6 +1,6 @@
 # Lab: weekly hill-climb
 
-_Generated 2026-12-08T12:49:34Z by `panthera-mvp lab run`. Do not edit._
+_Generated 2026-12-15T12:53:58Z by `panthera-mvp lab run`. Do not edit._
 
 > Exploratory lab: selected on past data, not verdict-eligible; ~17,800 straight bets are needed to confirm a +2% ROI, so most weeks correctly end in no change.
 
@@ -10,7 +10,7 @@ Straight bets, $100 flat = 1 unit, best-available price. Search space, guards an
 
 Evaluator `lab_eval_v1`. Champion `e050ea59da`, effective from 2026-11-09 (initial).
 
-Challengers evaluated so far: 16. To be promoted, a challenger needs at least 100 graded training bets; at least 30 games where the challenger differs from the champion; a paired z >= 2.63 (floor 2.0, raised by the multiple-testing penalty) that still holds with its single best game removed; and a holdout (the newest 3 weeks) where it is strictly better than the champion in mean profit per game where either bets, with at least one differing game. With fewer than 50 graded training games the run records `insufficient_data`. Details: `docs/lab/PROGRAM.md`.
+Challengers evaluated so far: 32. To be promoted, a challenger needs at least 100 graded training bets; at least 30 games where the challenger differs from the champion; a paired z >= 2.78 (floor 2.0, raised by the multiple-testing penalty) that still holds with its single best game removed; and a holdout (the newest 3 weeks) where it is strictly better than the champion in mean profit per game where either bets, with at least one differing game. With fewer than 50 graded training games the run records `insufficient_data`. Details: `docs/lab/PROGRAM.md`.
 
 **Replayed since 2026-11-09:** 39 graded bets, -8.24 units, ROI -21.1% per bet. Selected on past data; replayed from the logged features, not a live ticket.
 
@@ -41,6 +41,7 @@ Challengers evaluated so far: 16. To be promoted, a challenger needs at least 10
 
 | Run (UTC) | Week | Decision | Change tested | n | Challenger z (needed) | Why |
 |---|---|---|---|---|---|---|
+| 2026-12-15T12:53:58Z | 2026-W51 | insufficient_data | `signals.look_ahead.enabled` 0.0 -> 1.0 | 26 | 2.42 (2.63) | no challenger has min_bets=100 graded bets and min_diff_bets=30 games that differ from the champion in training (highest z 2.42 on 26 bets, 5 differing, signals.look_ahead.enabled False -> True) |
 | 2026-12-08T12:49:34Z | 2026-W50 | insufficient_data | `ticket.max_price_american` -115.0 -> -110.0 | 11 | 1.00 (2.35) | no challenger has min_bets=100 graded bets and min_diff_bets=30 games that differ from the champion in training (highest z 1 on 11 bets, 1 differing, ticket.max_price_american -115 -> -110) |
 | 2026-12-01T12:58:03Z | 2026-W49 | insufficient_data | - | 0 | - (-) | 0 graded training games, need 50 (holdout is the newest 3 weeks) |
 | 2026-11-24T12:49:34Z | 2026-W48 | insufficient_data | - | 0 | - (-) | 0 graded training games, need 50 (holdout is the newest 3 weeks) |
