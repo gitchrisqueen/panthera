@@ -1,6 +1,6 @@
 # NCAAF strategies
 
-_Generated 2026-12-16T13:17:47Z by `panthera-mvp ncaaf report` from `data/ncaaf/tickets/`. Do not edit._
+_Generated 2026-12-16T23:11:15Z by `panthera-mvp ncaaf report` from `data/ncaaf/tickets/`. Do not edit._
 
 Paper trades only: flat stakes, no real money. Intake record and the author's answers: `docs/strategy-intake/`.
 
@@ -87,10 +87,11 @@ Every leg the engine found qualifying, on the ticket or not, graded at its best-
 
 ### Decisions
 
-no_ticket: 15, ticket: 10, skip: 7
+no_ticket: 16, ticket: 10, skip: 7
 
 | Date | Decision | Reason |
 |---|---|---|
+| 2026-12-16 | no_ticket | 0 qualifying leg(s); a ticket needs 3 |
 | 2026-12-15 | no_ticket | 0 qualifying leg(s); a ticket needs 3 |
 | 2026-12-12 | no_ticket | 1 qualifying leg(s); a ticket needs 3 |
 | 2026-12-05 | skip | previous day's ticket lost (skip-day rule) |
@@ -104,7 +105,6 @@ no_ticket: 15, ticket: 10, skip: 7
 | 2026-11-19 | no_ticket | 1 qualifying leg(s); a ticket needs 3 |
 | 2026-11-18 | skip | previous day's ticket lost (skip-day rule) |
 | 2026-11-17 | ticket | 3 qualifying leg(s); top 3 taken |
-| 2026-11-15 | skip | previous day's ticket lost (skip-day rule) |
 
 ## cfb_spread_total_parlay_v2
 
@@ -118,11 +118,12 @@ no_ticket: 15, ticket: 10, skip: 7
 
 **In lineage:**
 
-- Bets: 40 (18-21-1 W-L-P, 0 pending)
+- Bets: 41 (18-21-1 W-L-P, 1 pending)
 - Staked $4,000, profit $-449.36, ROI -11.2%
 
 | Date | Legs | Price | Status | Profit |
 |---|---|---|---|---|
+| 2026-12-16 | Fresno State Bulldogs -2.5 (pending) | -110 | pending |  |
 | 2026-12-15 | Buffalo Bulls +13.5 (win) | -106 | win | $+94.34 |
 | 2026-12-05 | Toledo Rockets -7.5 (loss) | -105 | loss | $-100.00 |
 | 2026-12-05 | UCLA Bruins +14.5 (win) | -112 | win | $+89.29 |
@@ -168,11 +169,12 @@ no_ticket: 15, ticket: 10, skip: 7
 
 Every qualifying leg as a $100 straight bet at its best-available price (break-even 52.4% at -110). Includes legs the daily cap or the price floor kept off the placed bets above.
 
-- Singles: 101 (50-48-3 W-L-P, 0 pending)
+- Singles: 102 (50-48-3 W-L-P, 1 pending)
 - Staked $10,100, profit $-256.46, ROI -2.5%
 
 | Date | Pick | Matchup | Price | Signals | Result | P/L |
 |---|---|---|---|---|---|---|
+| 2026-12-16 | Fresno State Bulldogs -2.5 | South Alabama Jaguars @ Fresno State Bulldogs | -110 | S6 | pending |  |
 | 2026-12-15 | Buffalo Bulls +13.5 | Buffalo Bulls @ North Texas Mean Green | -106 | S6 | win | $+94.34 |
 | 2026-12-15 | Tulsa Golden Hurricane -3 | Kennesaw State Owls @ Tulsa Golden Hurricane | -120 | S6 | win | $+83.33 |
 | 2026-12-05 | UCLA Bruins +14.5 | UCLA Bruins @ Indiana Hoosiers | -112 | S6 | win | $+89.29 |
@@ -202,7 +204,6 @@ Every qualifying leg as a $100 straight bet at its best-available price (break-e
 | 2026-11-28 | Army Black Knights -4.5 | Army Black Knights @ Rice Owls | -108 | S6 | win | $+92.59 |
 | 2026-11-28 | Louisiana Ragin' Cajuns -4.5 | Louisiana Ragin' Cajuns @ Georgia State Panthers | -104 | S6 | loss | $-100.00 |
 | 2026-11-28 | Liberty Flames -17.5 | Liberty Flames @ Missouri State Bears | -112 | S6 | win | $+89.29 |
-| 2026-11-28 | LSU Tigers -14.5 | LSU Tigers @ Arkansas Razorbacks | -105 | S6 | win | $+95.24 |
 
 ### Qualifying legs by signal
 
@@ -211,14 +212,15 @@ Every leg the engine found qualifying, on the ticket or not, graded at its best-
 | Signal | Legs | W-L-P | Win % | vs 52.4% |
 |---|---|---|---|---|
 | S5 | 4 | 2-1-1 | 66.7% | +19.0 pts |
-| S6 | 97 | 48-47-2 | 50.5% | +2.9 pts |
+| S6 | 98 | 48-47-2 | 50.5% | +2.9 pts |
 
 ### Decisions
 
-ticket: 16, no_ticket: 3
+ticket: 17, no_ticket: 3
 
 | Date | Decision | Reason |
 |---|---|---|
+| 2026-12-16 | ticket | 1 qualifying leg(s); 1 placed |
 | 2026-12-15 | ticket | 2 qualifying leg(s); 1 placed; 1 priced worse than -115 |
 | 2026-12-12 | no_ticket | 0 qualifying leg(s); none to place |
 | 2026-12-05 | ticket | 2 qualifying leg(s); 2 placed |
@@ -232,4 +234,3 @@ ticket: 16, no_ticket: 3
 | 2026-11-19 | ticket | 1 qualifying leg(s); 1 placed |
 | 2026-11-18 | ticket | 1 qualifying leg(s); 1 placed |
 | 2026-11-17 | ticket | 2 qualifying leg(s); 1 placed; 1 priced worse than -115 |
-| 2026-11-15 | ticket | 1 qualifying leg(s); 1 placed |
