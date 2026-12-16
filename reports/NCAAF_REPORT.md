@@ -1,6 +1,6 @@
 # NCAAF strategies
 
-_Generated 2026-12-15T21:16:26Z by `panthera-mvp ncaaf report` from `data/ncaaf/tickets/`. Do not edit._
+_Generated 2026-12-16T13:17:47Z by `panthera-mvp ncaaf report` from `data/ncaaf/tickets/`. Do not edit._
 
 Paper trades only: flat stakes, no real money. Intake record and the author's answers: `docs/strategy-intake/`.
 
@@ -118,12 +118,12 @@ no_ticket: 15, ticket: 10, skip: 7
 
 **In lineage:**
 
-- Bets: 40 (17-21-1 W-L-P, 1 pending)
-- Staked $3,900, profit $-543.70, ROI -13.9%
+- Bets: 40 (18-21-1 W-L-P, 0 pending)
+- Staked $4,000, profit $-449.36, ROI -11.2%
 
 | Date | Legs | Price | Status | Profit |
 |---|---|---|---|---|
-| 2026-12-15 | Buffalo Bulls +13.5 (pending) | -106 | pending |  |
+| 2026-12-15 | Buffalo Bulls +13.5 (win) | -106 | win | $+94.34 |
 | 2026-12-05 | Toledo Rockets -7.5 (loss) | -105 | loss | $-100.00 |
 | 2026-12-05 | UCLA Bruins +14.5 (win) | -112 | win | $+89.29 |
 | 2026-12-04 | Boise State Broncos -17.5 (loss) | -103 | loss | $-100.00 |
@@ -168,13 +168,13 @@ no_ticket: 15, ticket: 10, skip: 7
 
 Every qualifying leg as a $100 straight bet at its best-available price (break-even 52.4% at -110). Includes legs the daily cap or the price floor kept off the placed bets above.
 
-- Singles: 101 (48-48-3 W-L-P, 2 pending)
-- Staked $9,900, profit $-434.13, ROI -4.4%
+- Singles: 101 (50-48-3 W-L-P, 0 pending)
+- Staked $10,100, profit $-256.46, ROI -2.5%
 
 | Date | Pick | Matchup | Price | Signals | Result | P/L |
 |---|---|---|---|---|---|---|
-| 2026-12-15 | Buffalo Bulls +13.5 | Buffalo Bulls @ North Texas Mean Green | -106 | S6 | pending |  |
-| 2026-12-15 | Tulsa Golden Hurricane -3 | Kennesaw State Owls @ Tulsa Golden Hurricane | -120 | S6 | pending |  |
+| 2026-12-15 | Buffalo Bulls +13.5 | Buffalo Bulls @ North Texas Mean Green | -106 | S6 | win | $+94.34 |
+| 2026-12-15 | Tulsa Golden Hurricane -3 | Kennesaw State Owls @ Tulsa Golden Hurricane | -120 | S6 | win | $+83.33 |
 | 2026-12-05 | UCLA Bruins +14.5 | UCLA Bruins @ Indiana Hoosiers | -112 | S6 | win | $+89.29 |
 | 2026-12-05 | Toledo Rockets -7.5 | Toledo Rockets @ Buffalo Bulls | -105 | S6 | loss | $-100.00 |
 | 2026-12-04 | Boise State Broncos -17.5 | San Diego State Aztecs @ Boise State Broncos | -103 | S6 | loss | $-100.00 |
@@ -211,7 +211,7 @@ Every leg the engine found qualifying, on the ticket or not, graded at its best-
 | Signal | Legs | W-L-P | Win % | vs 52.4% |
 |---|---|---|---|---|
 | S5 | 4 | 2-1-1 | 66.7% | +19.0 pts |
-| S6 | 97 | 46-47-2 | 49.5% | +1.8 pts |
+| S6 | 97 | 48-47-2 | 50.5% | +2.9 pts |
 
 ### Decisions
 
