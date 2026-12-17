@@ -1,6 +1,6 @@
 # NCAAF strategies
 
-_Generated 2026-12-16T23:14:56Z by `panthera-mvp ncaaf report` from `data/ncaaf/tickets/`. Do not edit._
+_Generated 2026-12-17T13:20:27Z by `panthera-mvp ncaaf report` from `data/ncaaf/tickets/`. Do not edit._
 
 Paper trades only: flat stakes, no real money. Intake record and the author's answers: `docs/strategy-intake/`.
 
@@ -118,12 +118,12 @@ no_ticket: 16, ticket: 10, skip: 7
 
 **In lineage:**
 
-- Bets: 41 (18-21-1 W-L-P, 1 pending)
-- Staked $4,000, profit $-449.36, ROI -11.2%
+- Bets: 41 (19-21-1 W-L-P, 0 pending)
+- Staked $4,100, profit $-358.45, ROI -8.7%
 
 | Date | Legs | Price | Status | Profit |
 |---|---|---|---|---|
-| 2026-12-16 | Fresno State Bulldogs -2.5 (pending) | -110 | pending |  |
+| 2026-12-16 | Fresno State Bulldogs -2.5 (win) | -110 | win | $+90.91 |
 | 2026-12-15 | Buffalo Bulls +13.5 (win) | -106 | win | $+94.34 |
 | 2026-12-05 | Toledo Rockets -7.5 (loss) | -105 | loss | $-100.00 |
 | 2026-12-05 | UCLA Bruins +14.5 (win) | -112 | win | $+89.29 |
@@ -169,12 +169,12 @@ no_ticket: 16, ticket: 10, skip: 7
 
 Every qualifying leg as a $100 straight bet at its best-available price (break-even 52.4% at -110). Includes legs the daily cap or the price floor kept off the placed bets above.
 
-- Singles: 102 (50-48-3 W-L-P, 1 pending)
-- Staked $10,100, profit $-256.46, ROI -2.5%
+- Singles: 102 (51-48-3 W-L-P, 0 pending)
+- Staked $10,200, profit $-165.55, ROI -1.6%
 
 | Date | Pick | Matchup | Price | Signals | Result | P/L |
 |---|---|---|---|---|---|---|
-| 2026-12-16 | Fresno State Bulldogs -2.5 | South Alabama Jaguars @ Fresno State Bulldogs | -110 | S6 | pending |  |
+| 2026-12-16 | Fresno State Bulldogs -2.5 | South Alabama Jaguars @ Fresno State Bulldogs | -110 | S6 | win | $+90.91 |
 | 2026-12-15 | Buffalo Bulls +13.5 | Buffalo Bulls @ North Texas Mean Green | -106 | S6 | win | $+94.34 |
 | 2026-12-15 | Tulsa Golden Hurricane -3 | Kennesaw State Owls @ Tulsa Golden Hurricane | -120 | S6 | win | $+83.33 |
 | 2026-12-05 | UCLA Bruins +14.5 | UCLA Bruins @ Indiana Hoosiers | -112 | S6 | win | $+89.29 |
@@ -212,7 +212,7 @@ Every leg the engine found qualifying, on the ticket or not, graded at its best-
 | Signal | Legs | W-L-P | Win % | vs 52.4% |
 |---|---|---|---|---|
 | S5 | 4 | 2-1-1 | 66.7% | +19.0 pts |
-| S6 | 98 | 48-47-2 | 50.5% | +2.9 pts |
+| S6 | 98 | 49-47-2 | 51.0% | +3.4 pts |
 
 ### Decisions
 
