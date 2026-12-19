@@ -1,6 +1,6 @@
 # NCAAF strategies
 
-_Generated 2026-12-18T15:12:55Z by `panthera-mvp ncaaf report` from `data/ncaaf/tickets/`. Do not edit._
+_Generated 2026-12-19T13:18:06Z by `panthera-mvp ncaaf report` from `data/ncaaf/tickets/`. Do not edit._
 
 Paper trades only: flat stakes, no real money. Intake record and the author's answers: `docs/strategy-intake/`.
 
@@ -36,13 +36,13 @@ Paper trades only: flat stakes, no real money. Intake record and the author's an
 
 Every qualifying leg as a $100 straight bet at its best-available price (break-even 52.4% at -110). Descriptive: the strategy's bet is still the ticket.
 
-- Singles: 155 (70-82-1 W-L-P, 2 pending)
-- Staked $15,300, profit $-1,854.95, ROI -12.1%
+- Singles: 155 (70-84-1 W-L-P, 0 pending)
+- Staked $15,500, profit $-2,054.95, ROI -13.3%
 
 | Date | Pick | Matchup | Price | Signals | Result | P/L |
 |---|---|---|---|---|---|---|
-| 2026-12-18 | Alabama Crimson Tide -15 | Cincinnati Bearcats @ Alabama Crimson Tide | -106 | S6 | pending |  |
-| 2026-12-18 | Florida Atlantic Owls +1.5 | UConn Huskies @ Florida Atlantic Owls | -114 | S1+S6 | pending |  |
+| 2026-12-18 | Alabama Crimson Tide -15 | Cincinnati Bearcats @ Alabama Crimson Tide | -106 | S6 | loss | $-100.00 |
+| 2026-12-18 | Florida Atlantic Owls +1.5 | UConn Huskies @ Florida Atlantic Owls | -114 | S1+S6 | loss | $-100.00 |
 | 2026-12-12 | Navy Midshipmen -2.5 | Navy Midshipmen @ Army Black Knights | -122 | S1 | loss | $-100.00 |
 | 2026-12-04 | New Mexico Lobos -9 | North Dakota State Bison @ New Mexico Lobos | -112 | S1 | loss | $-100.00 |
 | 2026-12-04 | Over 62 | Texas Tech Red Raiders @ Utah Utes | -110 | S2 | win | $+90.91 |
@@ -78,12 +78,12 @@ Every leg the engine found qualifying, on the ticket or not, graded at its best-
 
 | Signal | Legs | W-L-P | Win % | vs 52.4% |
 |---|---|---|---|---|
-| S1 | 57 | 26-30-0 | 46.4% | -1.2 pts |
+| S1 | 57 | 26-31-0 | 45.6% | -2.0 pts |
 | S2 | 25 | 11-14-0 | 44.0% | -3.6 pts |
 | S3 | 4 | 2-2-0 | 50.0% | +2.4 pts |
 | S4 | 10 | 8-2-0 | 80.0% | +32.4 pts |
 | S5 | 6 | 3-3-0 | 50.0% | +2.4 pts |
-| S6 | 73 | 31-39-1 | 44.3% | -3.3 pts |
+| S6 | 73 | 31-41-1 | 43.1% | -4.6 pts |
 
 ### Decisions
 
@@ -118,13 +118,13 @@ no_ticket: 17, ticket: 10, skip: 7
 
 **In lineage:**
 
-- Bets: 43 (19-21-1 W-L-P, 2 pending)
-- Staked $4,100, profit $-358.45, ROI -8.7%
+- Bets: 43 (19-23-1 W-L-P, 0 pending)
+- Staked $4,300, profit $-558.45, ROI -13.0%
 
 | Date | Legs | Price | Status | Profit |
 |---|---|---|---|---|
-| 2026-12-18 | Florida Atlantic Owls +1.5 (pending) | -114 | pending |  |
-| 2026-12-18 | Alabama Crimson Tide -15 (pending) | -106 | pending |  |
+| 2026-12-18 | Florida Atlantic Owls +1.5 (loss) | -114 | loss | $-100.00 |
+| 2026-12-18 | Alabama Crimson Tide -15 (loss) | -106 | loss | $-100.00 |
 | 2026-12-16 | Fresno State Bulldogs -2.5 (win) | -110 | win | $+90.91 |
 | 2026-12-15 | Buffalo Bulls +13.5 (win) | -106 | win | $+94.34 |
 | 2026-12-05 | Toledo Rockets -7.5 (loss) | -105 | loss | $-100.00 |
@@ -171,13 +171,13 @@ no_ticket: 17, ticket: 10, skip: 7
 
 Every qualifying leg as a $100 straight bet at its best-available price (break-even 52.4% at -110). Includes legs the daily cap or the price floor kept off the placed bets above.
 
-- Singles: 104 (51-48-3 W-L-P, 2 pending)
-- Staked $10,200, profit $-165.55, ROI -1.6%
+- Singles: 104 (51-50-3 W-L-P, 0 pending)
+- Staked $10,400, profit $-365.55, ROI -3.5%
 
 | Date | Pick | Matchup | Price | Signals | Result | P/L |
 |---|---|---|---|---|---|---|
-| 2026-12-18 | Alabama Crimson Tide -15 | Cincinnati Bearcats @ Alabama Crimson Tide | -106 | S6 | pending |  |
-| 2026-12-18 | Florida Atlantic Owls +1.5 | UConn Huskies @ Florida Atlantic Owls | -114 | S6 | pending |  |
+| 2026-12-18 | Alabama Crimson Tide -15 | Cincinnati Bearcats @ Alabama Crimson Tide | -106 | S6 | loss | $-100.00 |
+| 2026-12-18 | Florida Atlantic Owls +1.5 | UConn Huskies @ Florida Atlantic Owls | -114 | S6 | loss | $-100.00 |
 | 2026-12-16 | Fresno State Bulldogs -2.5 | South Alabama Jaguars @ Fresno State Bulldogs | -110 | S6 | win | $+90.91 |
 | 2026-12-15 | Buffalo Bulls +13.5 | Buffalo Bulls @ North Texas Mean Green | -106 | S6 | win | $+94.34 |
 | 2026-12-15 | Tulsa Golden Hurricane -3 | Kennesaw State Owls @ Tulsa Golden Hurricane | -120 | S6 | win | $+83.33 |
@@ -214,7 +214,7 @@ Every leg the engine found qualifying, on the ticket or not, graded at its best-
 | Signal | Legs | W-L-P | Win % | vs 52.4% |
 |---|---|---|---|---|
 | S5 | 4 | 2-1-1 | 66.7% | +19.0 pts |
-| S6 | 100 | 49-47-2 | 51.0% | +3.4 pts |
+| S6 | 100 | 49-49-2 | 50.0% | +2.4 pts |
 
 ### Decisions
 
