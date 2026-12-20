@@ -1,6 +1,6 @@
 # NCAAF strategies
 
-_Generated 2026-12-19T15:38:41Z by `panthera-mvp ncaaf report` from `data/ncaaf/tickets/`. Do not edit._
+_Generated 2026-12-20T13:18:58Z by `panthera-mvp ncaaf report` from `data/ncaaf/tickets/`. Do not edit._
 
 Paper trades only: flat stakes, no real money. Intake record and the author's answers: `docs/strategy-intake/`.
 
@@ -16,12 +16,12 @@ Paper trades only: flat stakes, no real money. Intake record and the author's an
 
 **In lineage:**
 
-- Tickets: 11 (2-8-0 W-L-P, 1 pending)
-- Staked $1,000, profit $+408.34, ROI +40.8%
+- Tickets: 11 (2-9-0 W-L-P, 0 pending)
+- Staked $1,100, profit $+308.34, ROI +28.0%
 
 | Date | Legs | Price | Status | Profit |
 |---|---|---|---|---|
-| 2026-12-19 | Boise State Broncos +24.5 (pending)<br>Iowa Hawkeyes +3.5 (pending)<br>Under 63.5 (pending) | +410 | pending |  |
+| 2026-12-19 | Boise State Broncos +24.5 (loss)<br>Iowa Hawkeyes +3.5 (win)<br>Under 63.5 (loss) | +410 | loss | $-100.00 |
 | 2026-12-04 | Boise State Broncos -17.5 (loss)<br>Over 62 (win)<br>New Mexico Lobos -9 (loss) | +612 | loss | $-100.00 |
 | 2026-11-27 | Memphis Tigers -19 (loss)<br>Mississippi State Bulldogs +18 (loss)<br>Tulsa Golden Hurricane +1 (loss) | +587 | loss | $-100.00 |
 | 2026-11-21 | Tennessee Tech Golden Eagles +31.5 (win)<br>Liberty Flames -17.5 (win)<br>Tulsa Golden Hurricane -22.5 (win) | +618 | win | $+618.33 |
@@ -37,14 +37,14 @@ Paper trades only: flat stakes, no real money. Intake record and the author's an
 
 Every qualifying leg as a $100 straight bet at its best-available price (break-even 52.4% at -110). Descriptive: the strategy's bet is still the ticket.
 
-- Singles: 158 (70-84-1 W-L-P, 3 pending)
-- Staked $15,500, profit $-2,054.95, ROI -13.3%
+- Singles: 158 (71-86-1 W-L-P, 0 pending)
+- Staked $15,800, profit $-2,162.36, ROI -13.7%
 
 | Date | Pick | Matchup | Price | Signals | Result | P/L |
 |---|---|---|---|---|---|---|
-| 2026-12-19 | Under 63.5 | Texas Tech Red Raiders @ Miami Hurricanes | -115 | S2 | pending |  |
-| 2026-12-19 | Boise State Broncos +24.5 | Boise State Broncos @ Texas Longhorns | -240 | S1+S6 | pending |  |
-| 2026-12-19 | Iowa Hawkeyes +3.5 | Iowa Hawkeyes @ Tennessee Volunteers | -108 | S1 | pending |  |
+| 2026-12-19 | Under 63.5 | Texas Tech Red Raiders @ Miami Hurricanes | -115 | S2 | loss | $-100.00 |
+| 2026-12-19 | Boise State Broncos +24.5 | Boise State Broncos @ Texas Longhorns | -240 | S1+S6 | loss | $-100.00 |
+| 2026-12-19 | Iowa Hawkeyes +3.5 | Iowa Hawkeyes @ Tennessee Volunteers | -108 | S1 | win | $+92.59 |
 | 2026-12-18 | Alabama Crimson Tide -15 | Cincinnati Bearcats @ Alabama Crimson Tide | -106 | S6 | loss | $-100.00 |
 | 2026-12-18 | Florida Atlantic Owls +1.5 | UConn Huskies @ Florida Atlantic Owls | -114 | S1+S6 | loss | $-100.00 |
 | 2026-12-12 | Navy Midshipmen -2.5 | Navy Midshipmen @ Army Black Knights | -122 | S1 | loss | $-100.00 |
@@ -79,12 +79,12 @@ Every leg the engine found qualifying, on the ticket or not, graded at its best-
 
 | Signal | Legs | W-L-P | Win % | vs 52.4% |
 |---|---|---|---|---|
-| S1 | 59 | 26-31-0 | 45.6% | -2.0 pts |
-| S2 | 26 | 11-14-0 | 44.0% | -3.6 pts |
+| S1 | 59 | 27-32-0 | 45.8% | -1.9 pts |
+| S2 | 26 | 11-15-0 | 42.3% | -5.3 pts |
 | S3 | 4 | 2-2-0 | 50.0% | +2.4 pts |
 | S4 | 10 | 8-2-0 | 80.0% | +32.4 pts |
 | S5 | 6 | 3-3-0 | 50.0% | +2.4 pts |
-| S6 | 74 | 31-41-1 | 43.1% | -4.6 pts |
+| S6 | 74 | 31-42-1 | 42.5% | -5.2 pts |
 
 ### Decisions
 
@@ -172,12 +172,12 @@ no_ticket: 17, ticket: 11, skip: 7
 
 Every qualifying leg as a $100 straight bet at its best-available price (break-even 52.4% at -110). Includes legs the daily cap or the price floor kept off the placed bets above.
 
-- Singles: 105 (51-50-3 W-L-P, 1 pending)
-- Staked $10,400, profit $-365.55, ROI -3.5%
+- Singles: 105 (51-51-3 W-L-P, 0 pending)
+- Staked $10,500, profit $-465.55, ROI -4.4%
 
 | Date | Pick | Matchup | Price | Signals | Result | P/L |
 |---|---|---|---|---|---|---|
-| 2026-12-19 | Boise State Broncos +24.5 | Boise State Broncos @ Texas Longhorns | -240 | S6 | pending |  |
+| 2026-12-19 | Boise State Broncos +24.5 | Boise State Broncos @ Texas Longhorns | -240 | S6 | loss | $-100.00 |
 | 2026-12-18 | Alabama Crimson Tide -15 | Cincinnati Bearcats @ Alabama Crimson Tide | -106 | S6 | loss | $-100.00 |
 | 2026-12-18 | Florida Atlantic Owls +1.5 | UConn Huskies @ Florida Atlantic Owls | -114 | S6 | loss | $-100.00 |
 | 2026-12-16 | Fresno State Bulldogs -2.5 | South Alabama Jaguars @ Fresno State Bulldogs | -110 | S6 | win | $+90.91 |
@@ -215,7 +215,7 @@ Every leg the engine found qualifying, on the ticket or not, graded at its best-
 | Signal | Legs | W-L-P | Win % | vs 52.4% |
 |---|---|---|---|---|
 | S5 | 4 | 2-1-1 | 66.7% | +19.0 pts |
-| S6 | 101 | 49-49-2 | 50.0% | +2.4 pts |
+| S6 | 101 | 49-50-2 | 49.5% | +1.9 pts |
 
 ### Decisions
 
