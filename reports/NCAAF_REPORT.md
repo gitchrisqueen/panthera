@@ -1,6 +1,6 @@
 # NCAAF strategies
 
-_Generated 2026-12-20T23:16:54Z by `panthera-mvp ncaaf report` from `data/ncaaf/tickets/`. Do not edit._
+_Generated 2026-12-21T15:13:27Z by `panthera-mvp ncaaf report` from `data/ncaaf/tickets/`. Do not edit._
 
 Paper trades only: flat stakes, no real money. Intake record and the author's answers: `docs/strategy-intake/`.
 
@@ -37,11 +37,12 @@ Paper trades only: flat stakes, no real money. Intake record and the author's an
 
 Every qualifying leg as a $100 straight bet at its best-available price (break-even 52.4% at -110). Descriptive: the strategy's bet is still the ticket.
 
-- Singles: 158 (71-86-1 W-L-P, 0 pending)
+- Singles: 159 (71-86-1 W-L-P, 1 pending)
 - Staked $15,800, profit $-2,162.36, ROI -13.7%
 
 | Date | Pick | Matchup | Price | Signals | Result | P/L |
 |---|---|---|---|---|---|---|
+| 2026-12-21 | App State Mountaineers -7 | App State Mountaineers @ Middle Tennessee Blue Raiders | -106 | S1 | pending |  |
 | 2026-12-19 | Under 63.5 | Texas Tech Red Raiders @ Miami Hurricanes | -115 | S2 | loss | $-100.00 |
 | 2026-12-19 | Boise State Broncos +24.5 | Boise State Broncos @ Texas Longhorns | -240 | S1+S6 | loss | $-100.00 |
 | 2026-12-19 | Iowa Hawkeyes +3.5 | Iowa Hawkeyes @ Tennessee Volunteers | -108 | S1 | win | $+92.59 |
@@ -71,7 +72,6 @@ Every qualifying leg as a $100 straight bet at its best-available price (break-e
 | 2026-11-21 | Pittsburgh Panthers +12.5 | Pittsburgh Panthers @ Louisville Cardinals | -110 | S1+S4 | loss | $-100.00 |
 | 2026-11-21 | Over 66 | Colorado State Rams @ Fresno State Bulldogs | -110 | S2 | win | $+90.91 |
 | 2026-11-21 | UNLV Rebels -6 | UNLV Rebels @ San José State Spartans | -113 | S1 | loss | $-100.00 |
-| 2026-11-21 | Arkansas State Red Wolves +15 | Arkansas State Red Wolves @ Louisiana Tech Bulldogs | -112 | S1 | loss | $-100.00 |
 
 ### Qualifying legs by signal
 
@@ -79,7 +79,7 @@ Every leg the engine found qualifying, on the ticket or not, graded at its best-
 
 | Signal | Legs | W-L-P | Win % | vs 52.4% |
 |---|---|---|---|---|
-| S1 | 59 | 27-32-0 | 45.8% | -1.9 pts |
+| S1 | 60 | 27-32-0 | 45.8% | -1.9 pts |
 | S2 | 26 | 11-15-0 | 42.3% | -5.3 pts |
 | S3 | 4 | 2-2-0 | 50.0% | +2.4 pts |
 | S4 | 10 | 8-2-0 | 80.0% | +32.4 pts |
@@ -88,10 +88,11 @@ Every leg the engine found qualifying, on the ticket or not, graded at its best-
 
 ### Decisions
 
-no_ticket: 17, ticket: 11, skip: 7
+no_ticket: 18, ticket: 11, skip: 7
 
 | Date | Decision | Reason |
 |---|---|---|
+| 2026-12-21 | no_ticket | 1 qualifying leg(s); a ticket needs 3 |
 | 2026-12-19 | ticket | 3 qualifying leg(s); top 3 taken |
 | 2026-12-18 | no_ticket | 2 qualifying leg(s); a ticket needs 3 |
 | 2026-12-16 | no_ticket | 0 qualifying leg(s); a ticket needs 3 |
@@ -105,7 +106,6 @@ no_ticket: 17, ticket: 11, skip: 7
 | 2026-11-24 | no_ticket | 1 qualifying leg(s); a ticket needs 3 |
 | 2026-11-21 | ticket | 43 qualifying leg(s); top 3 taken |
 | 2026-11-20 | ticket | 3 qualifying leg(s); top 3 taken |
-| 2026-11-19 | no_ticket | 1 qualifying leg(s); a ticket needs 3 |
 
 ## cfb_spread_total_parlay_v2
 
@@ -119,11 +119,12 @@ no_ticket: 17, ticket: 11, skip: 7
 
 **In lineage:**
 
-- Bets: 43 (19-23-1 W-L-P, 0 pending)
+- Bets: 44 (19-23-1 W-L-P, 1 pending)
 - Staked $4,300, profit $-558.45, ROI -13.0%
 
 | Date | Legs | Price | Status | Profit |
 |---|---|---|---|---|
+| 2026-12-21 | Western Michigan Broncos +14 (pending) | -109 | pending |  |
 | 2026-12-18 | Florida Atlantic Owls +1.5 (loss) | -114 | loss | $-100.00 |
 | 2026-12-18 | Alabama Crimson Tide -15 (loss) | -106 | loss | $-100.00 |
 | 2026-12-16 | Fresno State Bulldogs -2.5 (win) | -110 | win | $+90.91 |
@@ -135,19 +136,19 @@ no_ticket: 17, ticket: 11, skip: 7
 | 2026-11-28 | UCLA Bruins +5.5 (loss) | -115 | loss | $-100.00 |
 | 2026-11-28 | Under 77 (push) | -110 | push | $+0.00 |
 | 2026-11-28 | Under 45 (win) | -115 | win | $+86.96 |
-| 2026-11-28 | Jacksonville State Gamecocks +3 (win) | -105 | win | $+95.24 |
-| 2026-11-28 | SMU Mustangs -7 (loss) | -110 | loss | $-100.00 |
 | 2026-11-28 | Miami Hurricanes -24 (win) | -115 | win | $+86.96 |
+| 2026-11-28 | SMU Mustangs -7 (loss) | -110 | loss | $-100.00 |
+| 2026-11-28 | Jacksonville State Gamecocks +3 (win) | -105 | win | $+95.24 |
 | 2026-11-27 | Memphis Tigers -19 (loss) | -112 | loss | $-100.00 |
 | 2026-11-27 | New Mexico Lobos -6.5 (win) | -114 | win | $+87.72 |
 | 2026-11-27 | Florida State Seminoles +6.5 (loss) | -106 | loss | $-100.00 |
 | 2026-11-27 | North Dakota State Bison -7.5 (loss) | -115 | loss | $-100.00 |
-| 2026-11-21 | Liberty Flames -17.5 (win) | -103 | win | $+97.09 |
-| 2026-11-21 | UCLA Bruins -3.5 (loss) | -104 | loss | $-100.00 |
 | 2026-11-21 | App State Mountaineers -13.5 (loss) | -109 | loss | $-100.00 |
-| 2026-11-21 | Under 54 (loss) | -110 | loss | $-100.00 |
-| 2026-11-21 | Under 38.5 (win) | -115 | win | $+86.96 |
+| 2026-11-21 | UCLA Bruins -3.5 (loss) | -104 | loss | $-100.00 |
+| 2026-11-21 | Liberty Flames -17.5 (win) | -103 | win | $+97.09 |
 | 2026-11-21 | North Dakota State Bison -25.5 (loss) | -101 | loss | $-100.00 |
+| 2026-11-21 | Under 38.5 (win) | -115 | win | $+86.96 |
+| 2026-11-21 | Under 54 (loss) | -110 | loss | $-100.00 |
 | 2026-11-20 | UCF Knights +1.5 (win) | -108 | win | $+92.59 |
 | 2026-11-20 | Toledo Rockets -16 (win) | -113 | win | $+88.50 |
 | 2026-11-20 | Air Force Falcons -21.5 (win) | -110 | win | $+90.91 |
@@ -172,11 +173,12 @@ no_ticket: 17, ticket: 11, skip: 7
 
 Every qualifying leg as a $100 straight bet at its best-available price (break-even 52.4% at -110). Includes legs the daily cap or the price floor kept off the placed bets above.
 
-- Singles: 105 (51-51-3 W-L-P, 0 pending)
+- Singles: 106 (51-51-3 W-L-P, 1 pending)
 - Staked $10,500, profit $-465.55, ROI -4.4%
 
 | Date | Pick | Matchup | Price | Signals | Result | P/L |
 |---|---|---|---|---|---|---|
+| 2026-12-21 | Western Michigan Broncos +14 | Western Michigan Broncos @ Texas State Bobcats | -109 | S6 | pending |  |
 | 2026-12-19 | Boise State Broncos +24.5 | Boise State Broncos @ Texas Longhorns | -240 | S6 | loss | $-100.00 |
 | 2026-12-18 | Alabama Crimson Tide -15 | Cincinnati Bearcats @ Alabama Crimson Tide | -106 | S6 | loss | $-100.00 |
 | 2026-12-18 | Florida Atlantic Owls +1.5 | UConn Huskies @ Florida Atlantic Owls | -114 | S6 | loss | $-100.00 |
@@ -206,7 +208,6 @@ Every qualifying leg as a $100 straight bet at its best-available price (break-e
 | 2026-11-28 | Jacksonville State Gamecocks +3 | Jacksonville State Gamecocks @ Delaware Blue Hens | -105 | S6 | win | $+95.24 |
 | 2026-11-28 | Arkansas State Red Wolves -3.5 | Troy Trojans @ Arkansas State Red Wolves | -106 | S6 | win | $+94.34 |
 | 2026-11-28 | UCF Knights +2.5 | UCF Knights @ Colorado Buffaloes | -106 | S6 | loss | $-100.00 |
-| 2026-11-28 | Kansas State Wildcats +5 | Kansas State Wildcats @ Iowa State Cyclones | -101 | S6 | loss | $-100.00 |
 
 ### Qualifying legs by signal
 
@@ -215,14 +216,15 @@ Every leg the engine found qualifying, on the ticket or not, graded at its best-
 | Signal | Legs | W-L-P | Win % | vs 52.4% |
 |---|---|---|---|---|
 | S5 | 4 | 2-1-1 | 66.7% | +19.0 pts |
-| S6 | 101 | 49-50-2 | 49.5% | +1.9 pts |
+| S6 | 102 | 49-50-2 | 49.5% | +1.9 pts |
 
 ### Decisions
 
-ticket: 18, no_ticket: 4
+ticket: 19, no_ticket: 4
 
 | Date | Decision | Reason |
 |---|---|---|
+| 2026-12-21 | ticket | 1 qualifying leg(s); 1 placed |
 | 2026-12-19 | no_ticket | 1 qualifying leg(s); none to place; 1 priced worse than -115 |
 | 2026-12-18 | ticket | 2 qualifying leg(s); 2 placed |
 | 2026-12-16 | ticket | 1 qualifying leg(s); 1 placed |
@@ -236,4 +238,3 @@ ticket: 18, no_ticket: 4
 | 2026-11-24 | no_ticket | 0 qualifying leg(s); none to place |
 | 2026-11-21 | ticket | 22 qualifying leg(s); 6 placed; 1 priced worse than -115 |
 | 2026-11-20 | ticket | 3 qualifying leg(s); 3 placed |
-| 2026-11-19 | ticket | 1 qualifying leg(s); 1 placed |
