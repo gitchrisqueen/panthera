@@ -1,6 +1,6 @@
 # NCAAF strategies
 
-_Generated 2026-12-22T17:12:25Z by `panthera-mvp ncaaf report` from `data/ncaaf/tickets/`. Do not edit._
+_Generated 2026-12-23T13:18:24Z by `panthera-mvp ncaaf report` from `data/ncaaf/tickets/`. Do not edit._
 
 Paper trades only: flat stakes, no real money. Intake record and the author's answers: `docs/strategy-intake/`.
 
@@ -37,12 +37,12 @@ Paper trades only: flat stakes, no real money. Intake record and the author's an
 
 Every qualifying leg as a $100 straight bet at its best-available price (break-even 52.4% at -110). Descriptive: the strategy's bet is still the ticket.
 
-- Singles: 160 (72-86-1 W-L-P, 1 pending)
-- Staked $15,900, profit $-2,068.02, ROI -13.0%
+- Singles: 160 (73-86-1 W-L-P, 0 pending)
+- Staked $16,000, profit $-1,975.43, ROI -12.3%
 
 | Date | Pick | Matchup | Price | Signals | Result | P/L |
 |---|---|---|---|---|---|---|
-| 2026-12-22 | Washington Huskies -9.5 | Arizona State Sun Devils @ Washington Huskies | -108 | S1 | pending |  |
+| 2026-12-22 | Washington Huskies -9.5 | Arizona State Sun Devils @ Washington Huskies | -108 | S1 | win | $+92.59 |
 | 2026-12-21 | App State Mountaineers -7 | App State Mountaineers @ Middle Tennessee Blue Raiders | -106 | S1 | win | $+94.34 |
 | 2026-12-19 | Under 63.5 | Texas Tech Red Raiders @ Miami Hurricanes | -115 | S2 | loss | $-100.00 |
 | 2026-12-19 | Boise State Broncos +24.5 | Boise State Broncos @ Texas Longhorns | -240 | S1+S6 | loss | $-100.00 |
@@ -79,7 +79,7 @@ Every leg the engine found qualifying, on the ticket or not, graded at its best-
 
 | Signal | Legs | W-L-P | Win % | vs 52.4% |
 |---|---|---|---|---|
-| S1 | 61 | 28-32-0 | 46.7% | -1.0 pts |
+| S1 | 61 | 29-32-0 | 47.5% | -0.1 pts |
 | S2 | 26 | 11-15-0 | 42.3% | -5.3 pts |
 | S3 | 4 | 2-2-0 | 50.0% | +2.4 pts |
 | S4 | 10 | 8-2-0 | 80.0% | +32.4 pts |
@@ -119,13 +119,13 @@ no_ticket: 19, ticket: 11, skip: 7
 
 **In lineage:**
 
-- Bets: 46 (19-24-1 W-L-P, 2 pending)
-- Staked $4,400, profit $-658.45, ROI -15.0%
+- Bets: 46 (21-24-1 W-L-P, 0 pending)
+- Staked $4,600, profit $-468.53, ROI -10.2%
 
 | Date | Legs | Price | Status | Profit |
 |---|---|---|---|---|
-| 2026-12-22 | Toledo Rockets +11.5 (pending) | -110 | pending |  |
-| 2026-12-22 | Miami (OH) RedHawks +3.5 (pending) | -101 | pending |  |
+| 2026-12-22 | Toledo Rockets +11.5 (win) | -110 | win | $+90.91 |
+| 2026-12-22 | Miami (OH) RedHawks +3.5 (win) | -101 | win | $+99.01 |
 | 2026-12-21 | Western Michigan Broncos +14 (loss) | -109 | loss | $-100.00 |
 | 2026-12-18 | Florida Atlantic Owls +1.5 (loss) | -114 | loss | $-100.00 |
 | 2026-12-18 | Alabama Crimson Tide -15 (loss) | -106 | loss | $-100.00 |
@@ -175,13 +175,13 @@ no_ticket: 19, ticket: 11, skip: 7
 
 Every qualifying leg as a $100 straight bet at its best-available price (break-even 52.4% at -110). Includes legs the daily cap or the price floor kept off the placed bets above.
 
-- Singles: 108 (51-52-3 W-L-P, 2 pending)
-- Staked $10,600, profit $-565.55, ROI -5.3%
+- Singles: 108 (53-52-3 W-L-P, 0 pending)
+- Staked $10,800, profit $-375.63, ROI -3.5%
 
 | Date | Pick | Matchup | Price | Signals | Result | P/L |
 |---|---|---|---|---|---|---|
-| 2026-12-22 | Toledo Rockets +11.5 | Toledo Rockets @ Georgia Southern Eagles | -110 | S6 | pending |  |
-| 2026-12-22 | Miami (OH) RedHawks +3.5 | Delaware Blue Hens @ Miami (OH) RedHawks | -101 | S6 | pending |  |
+| 2026-12-22 | Toledo Rockets +11.5 | Toledo Rockets @ Georgia Southern Eagles | -110 | S6 | win | $+90.91 |
+| 2026-12-22 | Miami (OH) RedHawks +3.5 | Delaware Blue Hens @ Miami (OH) RedHawks | -101 | S6 | win | $+99.01 |
 | 2026-12-21 | Western Michigan Broncos +14 | Western Michigan Broncos @ Texas State Bobcats | -109 | S6 | loss | $-100.00 |
 | 2026-12-19 | Boise State Broncos +24.5 | Boise State Broncos @ Texas Longhorns | -240 | S6 | loss | $-100.00 |
 | 2026-12-18 | Alabama Crimson Tide -15 | Cincinnati Bearcats @ Alabama Crimson Tide | -106 | S6 | loss | $-100.00 |
@@ -218,7 +218,7 @@ Every leg the engine found qualifying, on the ticket or not, graded at its best-
 | Signal | Legs | W-L-P | Win % | vs 52.4% |
 |---|---|---|---|---|
 | S5 | 4 | 2-1-1 | 66.7% | +19.0 pts |
-| S6 | 104 | 49-51-2 | 49.0% | +1.4 pts |
+| S6 | 104 | 51-51-2 | 50.0% | +2.4 pts |
 
 ### Decisions
 
