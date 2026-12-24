@@ -1,6 +1,6 @@
 # NCAAF strategies
 
-_Generated 2026-12-23T23:15:35Z by `panthera-mvp ncaaf report` from `data/ncaaf/tickets/`. Do not edit._
+_Generated 2026-12-24T13:18:07Z by `panthera-mvp ncaaf report` from `data/ncaaf/tickets/`. Do not edit._
 
 Paper trades only: flat stakes, no real money. Intake record and the author's answers: `docs/strategy-intake/`.
 
@@ -37,13 +37,13 @@ Paper trades only: flat stakes, no real money. Intake record and the author's an
 
 Every qualifying leg as a $100 straight bet at its best-available price (break-even 52.4% at -110). Descriptive: the strategy's bet is still the ticket.
 
-- Singles: 162 (73-86-1 W-L-P, 2 pending)
-- Staked $16,000, profit $-1,975.43, ROI -12.3%
+- Singles: 162 (74-87-1 W-L-P, 0 pending)
+- Staked $16,200, profit $-1,988.47, ROI -12.3%
 
 | Date | Pick | Matchup | Price | Signals | Result | P/L |
 |---|---|---|---|---|---|---|
-| 2026-12-23 | Over 45 | Liberty Flames @ New Mexico Lobos | -115 | S2 | pending |  |
-| 2026-12-23 | Oregon State Beavers -1 | Stanford Cardinal @ Oregon State Beavers | -104 | S6 | pending |  |
+| 2026-12-23 | Over 45 | Liberty Flames @ New Mexico Lobos | -115 | S2 | win | $+86.96 |
+| 2026-12-23 | Oregon State Beavers -1 | Stanford Cardinal @ Oregon State Beavers | -104 | S6 | loss | $-100.00 |
 | 2026-12-22 | Washington Huskies -9.5 | Arizona State Sun Devils @ Washington Huskies | -108 | S1 | win | $+92.59 |
 | 2026-12-21 | App State Mountaineers -7 | App State Mountaineers @ Middle Tennessee Blue Raiders | -106 | S1 | win | $+94.34 |
 | 2026-12-19 | Under 63.5 | Texas Tech Red Raiders @ Miami Hurricanes | -115 | S2 | loss | $-100.00 |
@@ -80,11 +80,11 @@ Every leg the engine found qualifying, on the ticket or not, graded at its best-
 | Signal | Legs | W-L-P | Win % | vs 52.4% |
 |---|---|---|---|---|
 | S1 | 61 | 29-32-0 | 47.5% | -0.1 pts |
-| S2 | 27 | 11-15-0 | 42.3% | -5.3 pts |
+| S2 | 27 | 12-15-0 | 44.4% | -3.2 pts |
 | S3 | 4 | 2-2-0 | 50.0% | +2.4 pts |
 | S4 | 10 | 8-2-0 | 80.0% | +32.4 pts |
 | S5 | 6 | 3-3-0 | 50.0% | +2.4 pts |
-| S6 | 75 | 31-42-1 | 42.5% | -5.2 pts |
+| S6 | 75 | 31-43-1 | 41.9% | -5.7 pts |
 
 ### Decisions
 
@@ -119,14 +119,14 @@ no_ticket: 20, ticket: 11, skip: 7
 
 **In lineage:**
 
-- Bets: 49 (21-24-1 W-L-P, 3 pending)
-- Staked $4,600, profit $-468.53, ROI -10.2%
+- Bets: 49 (21-26-2 W-L-P, 0 pending)
+- Staked $4,900, profit $-668.53, ROI -13.6%
 
 | Date | Legs | Price | Status | Profit |
 |---|---|---|---|---|
-| 2026-12-23 | Jacksonville State Gamecocks +6 (pending) | -106 | pending |  |
-| 2026-12-23 | UTSA Roadrunners +10 (pending) | -112 | pending |  |
-| 2026-12-23 | Oregon State Beavers -1 (pending) | -104 | pending |  |
+| 2026-12-23 | Jacksonville State Gamecocks +6 (push) | -106 | push | $+0.00 |
+| 2026-12-23 | UTSA Roadrunners +10 (loss) | -112 | loss | $-100.00 |
+| 2026-12-23 | Oregon State Beavers -1 (loss) | -104 | loss | $-100.00 |
 | 2026-12-22 | Toledo Rockets +11.5 (win) | -110 | win | $+90.91 |
 | 2026-12-22 | Miami (OH) RedHawks +3.5 (win) | -101 | win | $+99.01 |
 | 2026-12-21 | Western Michigan Broncos +14 (loss) | -109 | loss | $-100.00 |
@@ -178,14 +178,14 @@ no_ticket: 20, ticket: 11, skip: 7
 
 Every qualifying leg as a $100 straight bet at its best-available price (break-even 52.4% at -110). Includes legs the daily cap or the price floor kept off the placed bets above.
 
-- Singles: 111 (53-52-3 W-L-P, 3 pending)
-- Staked $10,800, profit $-375.63, ROI -3.5%
+- Singles: 111 (53-54-4 W-L-P, 0 pending)
+- Staked $11,100, profit $-575.63, ROI -5.2%
 
 | Date | Pick | Matchup | Price | Signals | Result | P/L |
 |---|---|---|---|---|---|---|
-| 2026-12-23 | Oregon State Beavers -1 | Stanford Cardinal @ Oregon State Beavers | -104 | S6 | pending |  |
-| 2026-12-23 | UTSA Roadrunners +10 | UTSA Roadrunners @ Air Force Falcons | -112 | S6 | pending |  |
-| 2026-12-23 | Jacksonville State Gamecocks +6 | Louisiana Ragin' Cajuns @ Jacksonville State Gamecocks | -106 | S6 | pending |  |
+| 2026-12-23 | Oregon State Beavers -1 | Stanford Cardinal @ Oregon State Beavers | -104 | S6 | loss | $-100.00 |
+| 2026-12-23 | UTSA Roadrunners +10 | UTSA Roadrunners @ Air Force Falcons | -112 | S6 | loss | $-100.00 |
+| 2026-12-23 | Jacksonville State Gamecocks +6 | Louisiana Ragin' Cajuns @ Jacksonville State Gamecocks | -106 | S6 | push | $+0.00 |
 | 2026-12-22 | Toledo Rockets +11.5 | Toledo Rockets @ Georgia Southern Eagles | -110 | S6 | win | $+90.91 |
 | 2026-12-22 | Miami (OH) RedHawks +3.5 | Delaware Blue Hens @ Miami (OH) RedHawks | -101 | S6 | win | $+99.01 |
 | 2026-12-21 | Western Michigan Broncos +14 | Western Michigan Broncos @ Texas State Bobcats | -109 | S6 | loss | $-100.00 |
@@ -221,7 +221,7 @@ Every leg the engine found qualifying, on the ticket or not, graded at its best-
 | Signal | Legs | W-L-P | Win % | vs 52.4% |
 |---|---|---|---|---|
 | S5 | 4 | 2-1-1 | 66.7% | +19.0 pts |
-| S6 | 107 | 51-51-2 | 50.0% | +2.4 pts |
+| S6 | 107 | 51-53-3 | 49.0% | +1.4 pts |
 
 ### Decisions
 
