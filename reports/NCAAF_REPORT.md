@@ -1,6 +1,6 @@
 # NCAAF strategies
 
-_Generated 2026-12-25T13:18:08Z by `panthera-mvp ncaaf report` from `data/ncaaf/tickets/`. Do not edit._
+_Generated 2026-12-26T15:38:44Z by `panthera-mvp ncaaf report` from `data/ncaaf/tickets/`. Do not edit._
 
 Paper trades only: flat stakes, no real money. Intake record and the author's answers: `docs/strategy-intake/`.
 
@@ -16,11 +16,12 @@ Paper trades only: flat stakes, no real money. Intake record and the author's an
 
 **In lineage:**
 
-- Tickets: 11 (2-9-0 W-L-P, 0 pending)
+- Tickets: 12 (2-9-0 W-L-P, 1 pending)
 - Staked $1,100, profit $+308.34, ROI +28.0%
 
 | Date | Legs | Price | Status | Profit |
 |---|---|---|---|---|
+| 2026-12-26 | Northwestern Wildcats -1 (pending)<br>James Madison Dukes -7.5 (pending)<br>Marshall Thundering Herd -4 (pending) | +628 | pending |  |
 | 2026-12-19 | Boise State Broncos +24.5 (loss)<br>Iowa Hawkeyes +3.5 (win)<br>Under 63.5 (loss) | +410 | loss | $-100.00 |
 | 2026-12-04 | Boise State Broncos -17.5 (loss)<br>Over 62 (win)<br>New Mexico Lobos -9 (loss) | +612 | loss | $-100.00 |
 | 2026-11-27 | Memphis Tigers -19 (loss)<br>Mississippi State Bulldogs +18 (loss)<br>Tulsa Golden Hurricane +1 (loss) | +587 | loss | $-100.00 |
@@ -37,11 +38,15 @@ Paper trades only: flat stakes, no real money. Intake record and the author's an
 
 Every qualifying leg as a $100 straight bet at its best-available price (break-even 52.4% at -110). Descriptive: the strategy's bet is still the ticket.
 
-- Singles: 163 (75-87-1 W-L-P, 0 pending)
+- Singles: 167 (75-87-1 W-L-P, 4 pending)
 - Staked $16,300, profit $-1,895.01, ROI -11.6%
 
 | Date | Pick | Matchup | Price | Signals | Result | P/L |
 |---|---|---|---|---|---|---|
+| 2026-12-26 | UCF Knights -3.5 | Minnesota Golden Gophers @ UCF Knights | -110 | S1 | pending |  |
+| 2026-12-26 | Marshall Thundering Herd -4 | Marshall Thundering Herd @ Central Michigan Chippewas | -110 | S1 | pending |  |
+| 2026-12-26 | James Madison Dukes -7.5 | James Madison Dukes @ Pittsburgh Panthers | -109 | S1 | pending |  |
+| 2026-12-26 | Northwestern Wildcats -1 | Virginia Cavaliers @ Northwestern Wildcats | -101 | S1 | pending |  |
 | 2026-12-24 | UNLV Rebels -4.5 | San Diego State Aztecs @ UNLV Rebels | -107 | S1 | win | $+93.46 |
 | 2026-12-23 | Over 45 | Liberty Flames @ New Mexico Lobos | -115 | S2 | win | $+86.96 |
 | 2026-12-23 | Oregon State Beavers -1 | Stanford Cardinal @ Oregon State Beavers | -104 | S6 | loss | $-100.00 |
@@ -68,10 +73,6 @@ Every qualifying leg as a $100 straight bet at its best-available price (break-e
 | 2026-11-27 | Under 44.5 | Toledo Rockets @ Ohio Bobcats | -105 | S2 | loss | $-100.00 |
 | 2026-11-26 | Texas Tech Red Raiders -14 | TCU Horned Frogs @ Texas Tech Red Raiders | -104 | S1 | win | $+96.15 |
 | 2026-11-24 | Miami (OH) RedHawks +5 | Miami (OH) RedHawks @ Western Michigan Broncos | -108 | S1 | win | $+92.59 |
-| 2026-11-21 | Nevada Wolf Pack -6 | Hawai'i Rainbow Warriors @ Nevada Wolf Pack | -110 | S1 | win | $+90.91 |
-| 2026-11-21 | Boise State Broncos -20 | San Diego State Aztecs @ Boise State Broncos | -109 | S1 | loss | $-100.00 |
-| 2026-11-21 | Utah Utes -8 | Utah Utes @ TCU Horned Frogs | -109 | S1 | win | $+91.74 |
-| 2026-11-21 | UAB Blazers +5 | UTSA Roadrunners @ UAB Blazers | -106 | S1 | win | $+94.34 |
 
 ### Qualifying legs by signal
 
@@ -79,7 +80,7 @@ Every leg the engine found qualifying, on the ticket or not, graded at its best-
 
 | Signal | Legs | W-L-P | Win % | vs 52.4% |
 |---|---|---|---|---|
-| S1 | 62 | 30-32-0 | 48.4% | +0.8 pts |
+| S1 | 66 | 30-32-0 | 48.4% | +0.8 pts |
 | S2 | 27 | 12-15-0 | 44.4% | -3.2 pts |
 | S3 | 4 | 2-2-0 | 50.0% | +2.4 pts |
 | S4 | 10 | 8-2-0 | 80.0% | +32.4 pts |
@@ -88,10 +89,11 @@ Every leg the engine found qualifying, on the ticket or not, graded at its best-
 
 ### Decisions
 
-no_ticket: 21, ticket: 11, skip: 7
+no_ticket: 21, ticket: 12, skip: 7
 
 | Date | Decision | Reason |
 |---|---|---|
+| 2026-12-26 | ticket | 4 qualifying leg(s); top 3 taken |
 | 2026-12-24 | no_ticket | 1 qualifying leg(s); a ticket needs 3 |
 | 2026-12-23 | no_ticket | 2 qualifying leg(s); a ticket needs 3 |
 | 2026-12-22 | no_ticket | 1 qualifying leg(s); a ticket needs 3 |
@@ -105,7 +107,6 @@ no_ticket: 21, ticket: 11, skip: 7
 | 2026-12-04 | ticket | 3 qualifying leg(s); top 3 taken |
 | 2026-11-28 | skip | previous day's ticket lost (skip-day rule) |
 | 2026-11-27 | ticket | 10 qualifying leg(s); top 3 taken |
-| 2026-11-26 | no_ticket | 1 qualifying leg(s); a ticket needs 3 |
 
 ## cfb_spread_total_parlay_v2
 
@@ -119,11 +120,12 @@ no_ticket: 21, ticket: 11, skip: 7
 
 **In lineage:**
 
-- Bets: 50 (22-26-2 W-L-P, 0 pending)
+- Bets: 51 (22-26-2 W-L-P, 1 pending)
 - Staked $5,000, profit $-571.44, ROI -11.4%
 
 | Date | Legs | Price | Status | Profit |
 |---|---|---|---|---|
+| 2026-12-26 | Illinois Fighting Illini +7.5 (pending) | -106 | pending |  |
 | 2026-12-24 | Wyoming Cowboys -1 (win) | -103 | win | $+97.09 |
 | 2026-12-23 | Jacksonville State Gamecocks +6 (push) | -106 | push | $+0.00 |
 | 2026-12-23 | UTSA Roadrunners +10 (loss) | -112 | loss | $-100.00 |
@@ -135,8 +137,8 @@ no_ticket: 21, ticket: 11, skip: 7
 | 2026-12-18 | Alabama Crimson Tide -15 (loss) | -106 | loss | $-100.00 |
 | 2026-12-16 | Fresno State Bulldogs -2.5 (win) | -110 | win | $+90.91 |
 | 2026-12-15 | Buffalo Bulls +13.5 (win) | -106 | win | $+94.34 |
-| 2026-12-05 | UCLA Bruins +14.5 (win) | -112 | win | $+89.29 |
 | 2026-12-05 | Toledo Rockets -7.5 (loss) | -105 | loss | $-100.00 |
+| 2026-12-05 | UCLA Bruins +14.5 (win) | -112 | win | $+89.29 |
 | 2026-12-04 | Boise State Broncos -17.5 (loss) | -103 | loss | $-100.00 |
 | 2026-12-04 | Liberty Flames -11 (loss) | -112 | loss | $-100.00 |
 | 2026-11-28 | Miami Hurricanes -24 (win) | -115 | win | $+86.96 |
@@ -179,11 +181,12 @@ no_ticket: 21, ticket: 11, skip: 7
 
 Every qualifying leg as a $100 straight bet at its best-available price (break-even 52.4% at -110). Includes legs the daily cap or the price floor kept off the placed bets above.
 
-- Singles: 112 (54-54-4 W-L-P, 0 pending)
+- Singles: 113 (54-54-4 W-L-P, 1 pending)
 - Staked $11,200, profit $-478.54, ROI -4.3%
 
 | Date | Pick | Matchup | Price | Signals | Result | P/L |
 |---|---|---|---|---|---|---|
+| 2026-12-26 | Illinois Fighting Illini +7.5 | Illinois Fighting Illini @ North Carolina Tar Heels | -106 | S6 | pending |  |
 | 2026-12-24 | Wyoming Cowboys -1 | Wyoming Cowboys @ Tulane Green Wave | -103 | S6 | win | $+97.09 |
 | 2026-12-23 | Oregon State Beavers -1 | Stanford Cardinal @ Oregon State Beavers | -104 | S6 | loss | $-100.00 |
 | 2026-12-23 | UTSA Roadrunners +10 | UTSA Roadrunners @ Air Force Falcons | -112 | S6 | loss | $-100.00 |
@@ -213,7 +216,6 @@ Every qualifying leg as a $100 straight bet at its best-available price (break-e
 | 2026-11-28 | Missouri Tigers -1 | Oklahoma Sooners @ Missouri Tigers | -106 | S6 | loss | $-100.00 |
 | 2026-11-28 | North Texas Mean Green -2.5 | UAB Blazers @ North Texas Mean Green | -106 | S6 | win | $+94.34 |
 | 2026-11-28 | SMU Mustangs -7 | SMU Mustangs @ Stanford Cardinal | -110 | S6 | loss | $-100.00 |
-| 2026-11-28 | UCLA Bruins +5.5 | USC Trojans @ UCLA Bruins | -115 | S6 | loss | $-100.00 |
 
 ### Qualifying legs by signal
 
@@ -222,14 +224,15 @@ Every leg the engine found qualifying, on the ticket or not, graded at its best-
 | Signal | Legs | W-L-P | Win % | vs 52.4% |
 |---|---|---|---|---|
 | S5 | 4 | 2-1-1 | 66.7% | +19.0 pts |
-| S6 | 108 | 52-53-3 | 49.5% | +1.9 pts |
+| S6 | 109 | 52-53-3 | 49.5% | +1.9 pts |
 
 ### Decisions
 
-ticket: 22, no_ticket: 4
+ticket: 23, no_ticket: 4
 
 | Date | Decision | Reason |
 |---|---|---|
+| 2026-12-26 | ticket | 1 qualifying leg(s); 1 placed |
 | 2026-12-24 | ticket | 1 qualifying leg(s); 1 placed |
 | 2026-12-23 | ticket | 3 qualifying leg(s); 3 placed |
 | 2026-12-22 | ticket | 2 qualifying leg(s); 2 placed |
@@ -243,4 +246,3 @@ ticket: 22, no_ticket: 4
 | 2026-12-04 | ticket | 2 qualifying leg(s); 2 placed |
 | 2026-11-28 | ticket | 29 qualifying leg(s); 6 placed; 3 priced worse than -115 |
 | 2026-11-27 | ticket | 6 qualifying leg(s); 4 placed; 2 priced worse than -115 |
-| 2026-11-26 | no_ticket | 0 qualifying leg(s); none to place |
