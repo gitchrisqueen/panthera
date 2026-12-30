@@ -1,0 +1,6226 @@
+[
+ {
+  "id": "2e4a59a16f781cbe48729602229c826b",
+  "sport_key": "americanfootball_ncaaf",
+  "sport_title": "NCAAF",
+  "commence_time": "2026-12-30T20:03:14Z",
+  "home_team": "Kentucky Wildcats",
+  "away_team": "Penn State Nittany Lions",
+  "bookmakers": [
+   {
+    "key": "fanduel",
+    "title": "FanDuel",
+    "last_update": "2026-12-30T23:14:45Z",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-30T23:14:45Z",
+      "outcomes": [
+       {
+        "name": "Kentucky Wildcats",
+        "price": -400
+       },
+       {
+        "name": "Penn State Nittany Lions",
+        "price": 285
+       }
+      ]
+     },
+     {
+      "key": "spreads",
+      "last_update": "2026-12-30T23:14:45Z",
+      "outcomes": [
+       {
+        "name": "Kentucky Wildcats",
+        "price": -340,
+        "point": -2.5
+       },
+       {
+        "name": "Penn State Nittany Lions",
+        "price": 235,
+        "point": 2.5
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-30T23:14:45Z",
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": -125,
+        "point": 39.5
+       },
+       {
+        "name": "Under",
+        "price": -106,
+        "point": 39.5
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "bovada",
+    "title": "Bovada",
+    "last_update": "2026-12-30T23:08:09Z",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-30T23:08:09Z",
+      "outcomes": [
+       {
+        "name": "Kentucky Wildcats",
+        "price": -475
+       },
+       {
+        "name": "Penn State Nittany Lions",
+        "price": 315
+       }
+      ]
+     },
+     {
+      "key": "spreads",
+      "last_update": "2026-12-30T23:08:09Z",
+      "outcomes": [
+       {
+        "name": "Kentucky Wildcats",
+        "price": -105,
+        "point": -3.5
+       },
+       {
+        "name": "Penn State Nittany Lions",
+        "price": -125,
+        "point": 3.5
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-30T23:08:09Z",
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": -130,
+        "point": 44.0
+       },
+       {
+        "name": "Under",
+        "price": 100,
+        "point": 44.0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "draftkings",
+    "title": "DraftKings",
+    "last_update": "2026-12-30T23:13:49Z",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-30T23:13:49Z",
+      "outcomes": [
+       {
+        "name": "Kentucky Wildcats",
+        "price": -116
+       },
+       {
+        "name": "Penn State Nittany Lions",
+        "price": -114
+       }
+      ]
+     },
+     {
+      "key": "spreads",
+      "last_update": "2026-12-30T23:13:49Z",
+      "outcomes": [
+       {
+        "name": "Kentucky Wildcats",
+        "price": -112,
+        "point": -1.5
+       },
+       {
+        "name": "Penn State Nittany Lions",
+        "price": -119,
+        "point": 1.5
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-30T23:13:49Z",
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": -120,
+        "point": 46.5
+       },
+       {
+        "name": "Under",
+        "price": -111,
+        "point": 46.5
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "betmgm",
+    "title": "BetMGM",
+    "last_update": "2026-12-30T23:14:27Z",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-30T23:14:27Z",
+      "outcomes": [
+       {
+        "name": "Kentucky Wildcats",
+        "price": -135
+       },
+       {
+        "name": "Penn State Nittany Lions",
+        "price": 105
+       }
+      ]
+     },
+     {
+      "key": "spreads",
+      "last_update": "2026-12-30T23:14:27Z",
+      "outcomes": [
+       {
+        "name": "Kentucky Wildcats",
+        "price": -120,
+        "point": -2.5
+       },
+       {
+        "name": "Penn State Nittany Lions",
+        "price": -108,
+        "point": 2.5
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-30T23:14:27Z",
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": -102,
+        "point": 44.5
+       },
+       {
+        "name": "Under",
+        "price": -118,
+        "point": 44.5
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "3a6f1aa778073678bf480e7ea6a4f2a5",
+  "sport_key": "americanfootball_ncaaf",
+  "sport_title": "NCAAF",
+  "commence_time": "2026-12-31T00:30:00Z",
+  "home_team": "Utah Utes",
+  "away_team": "Miami Hurricanes",
+  "bookmakers": [
+   {
+    "key": "draftkings",
+    "title": "DraftKings",
+    "last_update": "2026-12-30T23:13:49Z",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-30T23:13:49Z",
+      "outcomes": [
+       {
+        "name": "Miami Hurricanes",
+        "price": -110
+       },
+       {
+        "name": "Utah Utes",
+        "price": -110
+       }
+      ]
+     },
+     {
+      "key": "spreads",
+      "last_update": "2026-12-30T23:13:49Z",
+      "outcomes": [
+       {
+        "name": "Miami Hurricanes",
+        "price": -120,
+        "point": 1.5
+       },
+       {
+        "name": "Utah Utes",
+        "price": 100,
+        "point": -1.5
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-30T23:13:49Z",
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": -115,
+        "point": 60.5
+       },
+       {
+        "name": "Under",
+        "price": -105,
+        "point": 60.5
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "betonlineag",
+    "title": "BetOnline.ag",
+    "last_update": "2026-12-30T23:14:45Z",
+    "markets": [
+     {
+      "key": "spreads",
+      "last_update": "2026-12-30T23:14:45Z",
+      "outcomes": [
+       {
+        "name": "Miami Hurricanes",
+        "price": -107,
+        "point": -1.0
+       },
+       {
+        "name": "Utah Utes",
+        "price": -113,
+        "point": 1.0
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-30T23:14:45Z",
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": -110,
+        "point": 60.5
+       },
+       {
+        "name": "Under",
+        "price": -110,
+        "point": 60.5
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "fanduel",
+    "title": "FanDuel",
+    "last_update": "2026-12-30T23:14:45Z",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-30T23:14:45Z",
+      "outcomes": [
+       {
+        "name": "Miami Hurricanes",
+        "price": -110
+       },
+       {
+        "name": "Utah Utes",
+        "price": -110
+       }
+      ]
+     },
+     {
+      "key": "spreads",
+      "last_update": "2026-12-30T23:14:45Z",
+      "outcomes": [
+       {
+        "name": "Miami Hurricanes",
+        "price": 100,
+        "point": -1.5
+       },
+       {
+        "name": "Utah Utes",
+        "price": -120,
+        "point": 1.5
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-30T23:14:45Z",
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": -112,
+        "point": 60.5
+       },
+       {
+        "name": "Under",
+        "price": -108,
+        "point": 60.5
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "bovada",
+    "title": "Bovada",
+    "last_update": "2026-12-30T23:14:31Z",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-30T23:14:31Z",
+      "outcomes": [
+       {
+        "name": "Miami Hurricanes",
+        "price": -108
+       },
+       {
+        "name": "Utah Utes",
+        "price": -112
+       }
+      ]
+     },
+     {
+      "key": "spreads",
+      "last_update": "2026-12-30T23:14:31Z",
+      "outcomes": [
+       {
+        "name": "Miami Hurricanes",
+        "price": -117,
+        "point": 1.0
+       },
+       {
+        "name": "Utah Utes",
+        "price": -103,
+        "point": -1.0
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-30T23:14:31Z",
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": -110,
+        "point": 60.5
+       },
+       {
+        "name": "Under",
+        "price": -110,
+        "point": 60.5
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "betrivers",
+    "title": "BetRivers",
+    "last_update": "2026-12-30T23:14:47Z",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-30T23:14:47Z",
+      "outcomes": [
+       {
+        "name": "Miami Hurricanes",
+        "price": -114
+       },
+       {
+        "name": "Utah Utes",
+        "price": -108
+       }
+      ]
+     },
+     {
+      "key": "spreads",
+      "last_update": "2026-12-30T23:14:47Z",
+      "outcomes": [
+       {
+        "name": "Miami Hurricanes",
+        "price": -110,
+        "point": -1.0
+       },
+       {
+        "name": "Utah Utes",
+        "price": -113,
+        "point": 1.0
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-30T23:14:47Z",
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": -113,
+        "point": 60.5
+       },
+       {
+        "name": "Under",
+        "price": -110,
+        "point": 60.5
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "betmgm",
+    "title": "BetMGM",
+    "last_update": "2026-12-30T23:14:27Z",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-30T23:14:27Z",
+      "outcomes": [
+       {
+        "name": "Miami Hurricanes",
+        "price": -110
+       },
+       {
+        "name": "Utah Utes",
+        "price": -108
+       }
+      ]
+     },
+     {
+      "key": "spreads",
+      "last_update": "2026-12-30T23:14:27Z",
+      "outcomes": [
+       {
+        "name": "Miami Hurricanes",
+        "price": -108,
+        "point": -1.0
+       },
+       {
+        "name": "Utah Utes",
+        "price": -110,
+        "point": 1.0
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-30T23:14:27Z",
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": -110,
+        "point": 60.5
+       },
+       {
+        "name": "Under",
+        "price": -108,
+        "point": 60.5
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "betus",
+    "title": "BetUS",
+    "last_update": "2026-12-30T23:14:31Z",
+    "markets": [
+     {
+      "key": "spreads",
+      "last_update": "2026-12-30T23:14:31Z",
+      "outcomes": [
+       {
+        "name": "Miami Hurricanes",
+        "price": -110,
+        "point": 0.0
+       },
+       {
+        "name": "Utah Utes",
+        "price": -110,
+        "point": 0.0
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-30T23:14:31Z",
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": -110,
+        "point": 60.5
+       },
+       {
+        "name": "Under",
+        "price": -110,
+        "point": 60.5
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "74d55d760fa01449a948b2394e5f9b75",
+  "sport_key": "americanfootball_ncaaf",
+  "sport_title": "NCAAF",
+  "commence_time": "2026-12-31T17:00:00Z",
+  "home_team": "Nebraska Cornhuskers",
+  "away_team": "Florida Gators",
+  "bookmakers": [
+   {
+    "key": "fanduel",
+    "title": "FanDuel",
+    "last_update": "2026-12-30T23:14:45Z",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-30T23:14:45Z",
+      "outcomes": [
+       {
+        "name": "Florida Gators",
+        "price": -134
+       },
+       {
+        "name": "Nebraska Cornhuskers",
+        "price": 112
+       }
+      ]
+     },
+     {
+      "key": "spreads",
+      "last_update": "2026-12-30T23:14:45Z",
+      "outcomes": [
+       {
+        "name": "Florida Gators",
+        "price": -114,
+        "point": -2.5
+       },
+       {
+        "name": "Nebraska Cornhuskers",
+        "price": -106,
+        "point": 2.5
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-30T23:14:45Z",
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": -110,
+        "point": 47.5
+       },
+       {
+        "name": "Under",
+        "price": -110,
+        "point": 47.5
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "betonlineag",
+    "title": "BetOnline.ag",
+    "last_update": "2026-12-30T23:14:45Z",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-30T23:14:45Z",
+      "outcomes": [
+       {
+        "name": "Florida Gators",
+        "price": -130
+       },
+       {
+        "name": "Nebraska Cornhuskers",
+        "price": 110
+       }
+      ]
+     },
+     {
+      "key": "spreads",
+      "last_update": "2026-12-30T23:14:45Z",
+      "outcomes": [
+       {
+        "name": "Florida Gators",
+        "price": -110,
+        "point": -2.5
+       },
+       {
+        "name": "Nebraska Cornhuskers",
+        "price": -110,
+        "point": 2.5
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-30T23:14:45Z",
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": -110,
+        "point": 47.5
+       },
+       {
+        "name": "Under",
+        "price": -110,
+        "point": 47.5
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "lowvig",
+    "title": "LowVig.ag",
+    "last_update": "2026-12-30T23:14:18Z",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-30T23:14:18Z",
+      "outcomes": [
+       {
+        "name": "Florida Gators",
+        "price": -130
+       },
+       {
+        "name": "Nebraska Cornhuskers",
+        "price": 110
+       }
+      ]
+     },
+     {
+      "key": "spreads",
+      "last_update": "2026-12-30T23:14:18Z",
+      "outcomes": [
+       {
+        "name": "Florida Gators",
+        "price": -106,
+        "point": -2.5
+       },
+       {
+        "name": "Nebraska Cornhuskers",
+        "price": -106,
+        "point": 2.5
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-30T23:14:18Z",
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": -108,
+        "point": 47.5
+       },
+       {
+        "name": "Under",
+        "price": -108,
+        "point": 47.5
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "betus",
+    "title": "BetUS",
+    "last_update": "2026-12-30T23:14:31Z",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-30T23:14:31Z",
+      "outcomes": [
+       {
+        "name": "Florida Gators",
+        "price": -130
+       },
+       {
+        "name": "Nebraska Cornhuskers",
+        "price": 110
+       }
+      ]
+     },
+     {
+      "key": "spreads",
+      "last_update": "2026-12-30T23:14:31Z",
+      "outcomes": [
+       {
+        "name": "Florida Gators",
+        "price": -110,
+        "point": -2.5
+       },
+       {
+        "name": "Nebraska Cornhuskers",
+        "price": -110,
+        "point": 2.5
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-30T23:14:31Z",
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": -110,
+        "point": 47.5
+       },
+       {
+        "name": "Under",
+        "price": -110,
+        "point": 47.5
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "betrivers",
+    "title": "BetRivers",
+    "last_update": "2026-12-30T23:14:47Z",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-30T23:14:47Z",
+      "outcomes": [
+       {
+        "name": "Florida Gators",
+        "price": -141
+       },
+       {
+        "name": "Nebraska Cornhuskers",
+        "price": 115
+       }
+      ]
+     },
+     {
+      "key": "spreads",
+      "last_update": "2026-12-30T23:14:47Z",
+      "outcomes": [
+       {
+        "name": "Florida Gators",
+        "price": -117,
+        "point": -2.5
+       },
+       {
+        "name": "Nebraska Cornhuskers",
+        "price": -107,
+        "point": 2.5
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-30T23:14:47Z",
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": -110,
+        "point": 47.5
+       },
+       {
+        "name": "Under",
+        "price": -112,
+        "point": 47.5
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "bovada",
+    "title": "Bovada",
+    "last_update": "2026-12-30T23:14:31Z",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-30T23:14:31Z",
+      "outcomes": [
+       {
+        "name": "Florida Gators",
+        "price": -135
+       },
+       {
+        "name": "Nebraska Cornhuskers",
+        "price": 115
+       }
+      ]
+     },
+     {
+      "key": "spreads",
+      "last_update": "2026-12-30T23:14:31Z",
+      "outcomes": [
+       {
+        "name": "Florida Gators",
+        "price": -117,
+        "point": -2.0
+       },
+       {
+        "name": "Nebraska Cornhuskers",
+        "price": -103,
+        "point": 2.0
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-30T23:14:31Z",
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": -112,
+        "point": 47.0
+       },
+       {
+        "name": "Under",
+        "price": -108,
+        "point": 47.0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "draftkings",
+    "title": "DraftKings",
+    "last_update": "2026-12-30T23:13:49Z",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-30T23:13:49Z",
+      "outcomes": [
+       {
+        "name": "Florida Gators",
+        "price": -135
+       },
+       {
+        "name": "Nebraska Cornhuskers",
+        "price": 114
+       }
+      ]
+     },
+     {
+      "key": "spreads",
+      "last_update": "2026-12-30T23:13:49Z",
+      "outcomes": [
+       {
+        "name": "Florida Gators",
+        "price": -110,
+        "point": -2.5
+       },
+       {
+        "name": "Nebraska Cornhuskers",
+        "price": -110,
+        "point": 2.5
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-30T23:13:49Z",
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": -108,
+        "point": 47.5
+       },
+       {
+        "name": "Under",
+        "price": -112,
+        "point": 47.5
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "betmgm",
+    "title": "BetMGM",
+    "last_update": "2026-12-30T23:14:27Z",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-30T23:14:27Z",
+      "outcomes": [
+       {
+        "name": "Florida Gators",
+        "price": -130
+       },
+       {
+        "name": "Nebraska Cornhuskers",
+        "price": 110
+       }
+      ]
+     },
+     {
+      "key": "spreads",
+      "last_update": "2026-12-30T23:14:27Z",
+      "outcomes": [
+       {
+        "name": "Florida Gators",
+        "price": -108,
+        "point": -2.5
+       },
+       {
+        "name": "Nebraska Cornhuskers",
+        "price": -110,
+        "point": 2.5
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-30T23:14:27Z",
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": -108,
+        "point": 47.5
+       },
+       {
+        "name": "Under",
+        "price": -110,
+        "point": 47.5
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "4ccfae94cd012a831b8e7b9fbcbe8b02",
+  "sport_key": "americanfootball_ncaaf",
+  "sport_title": "NCAAF",
+  "commence_time": "2026-12-31T19:00:00Z",
+  "home_team": "UCLA Bruins",
+  "away_team": "SMU Mustangs",
+  "bookmakers": [
+   {
+    "key": "fanduel",
+    "title": "FanDuel",
+    "last_update": "2026-12-30T23:14:45Z",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-30T23:14:45Z",
+      "outcomes": [
+       {
+        "name": "SMU Mustangs",
+        "price": 265
+       },
+       {
+        "name": "UCLA Bruins",
+        "price": -335
+       }
+      ]
+     },
+     {
+      "key": "spreads",
+      "last_update": "2026-12-30T23:14:45Z",
+      "outcomes": [
+       {
+        "name": "SMU Mustangs",
+        "price": -110,
+        "point": 8.5
+       },
+       {
+        "name": "UCLA Bruins",
+        "price": -110,
+        "point": -8.5
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-30T23:14:45Z",
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": -106,
+        "point": 49.5
+       },
+       {
+        "name": "Under",
+        "price": -114,
+        "point": 49.5
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "betonlineag",
+    "title": "BetOnline.ag",
+    "last_update": "2026-12-30T23:14:45Z",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-30T23:14:45Z",
+      "outcomes": [
+       {
+        "name": "SMU Mustangs",
+        "price": 245
+       },
+       {
+        "name": "UCLA Bruins",
+        "price": -300
+       }
+      ]
+     },
+     {
+      "key": "spreads",
+      "last_update": "2026-12-30T23:14:45Z",
+      "outcomes": [
+       {
+        "name": "SMU Mustangs",
+        "price": -113,
+        "point": 8.5
+       },
+       {
+        "name": "UCLA Bruins",
+        "price": -107,
+        "point": -8.5
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-30T23:14:45Z",
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": -110,
+        "point": 49.0
+       },
+       {
+        "name": "Under",
+        "price": -110,
+        "point": 49.0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "lowvig",
+    "title": "LowVig.ag",
+    "last_update": "2026-12-30T23:14:18Z",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-30T23:14:18Z",
+      "outcomes": [
+       {
+        "name": "SMU Mustangs",
+        "price": 245
+       },
+       {
+        "name": "UCLA Bruins",
+        "price": -300
+       }
+      ]
+     },
+     {
+      "key": "spreads",
+      "last_update": "2026-12-30T23:14:18Z",
+      "outcomes": [
+       {
+        "name": "SMU Mustangs",
+        "price": -109,
+        "point": 8.5
+       },
+       {
+        "name": "UCLA Bruins",
+        "price": -103,
+        "point": -8.5
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-30T23:14:18Z",
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": -108,
+        "point": 49.0
+       },
+       {
+        "name": "Under",
+        "price": -108,
+        "point": 49.0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "betus",
+    "title": "BetUS",
+    "last_update": "2026-12-30T23:14:31Z",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-30T23:14:31Z",
+      "outcomes": [
+       {
+        "name": "SMU Mustangs",
+        "price": 260
+       },
+       {
+        "name": "UCLA Bruins",
+        "price": -320
+       }
+      ]
+     },
+     {
+      "key": "spreads",
+      "last_update": "2026-12-30T23:14:31Z",
+      "outcomes": [
+       {
+        "name": "SMU Mustangs",
+        "price": -110,
+        "point": 8.5
+       },
+       {
+        "name": "UCLA Bruins",
+        "price": -110,
+        "point": -8.5
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-30T23:14:31Z",
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": -110,
+        "point": 49.0
+       },
+       {
+        "name": "Under",
+        "price": -110,
+        "point": 49.0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "bovada",
+    "title": "Bovada",
+    "last_update": "2026-12-30T23:14:31Z",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-30T23:14:31Z",
+      "outcomes": [
+       {
+        "name": "SMU Mustangs",
+        "price": 245
+       },
+       {
+        "name": "UCLA Bruins",
+        "price": -295
+       }
+      ]
+     },
+     {
+      "key": "spreads",
+      "last_update": "2026-12-30T23:14:31Z",
+      "outcomes": [
+       {
+        "name": "SMU Mustangs",
+        "price": -112,
+        "point": 8.0
+       },
+       {
+        "name": "UCLA Bruins",
+        "price": -108,
+        "point": -8.0
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-30T23:14:31Z",
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": -108,
+        "point": 49.0
+       },
+       {
+        "name": "Under",
+        "price": -112,
+        "point": 49.0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "draftkings",
+    "title": "DraftKings",
+    "last_update": "2026-12-30T23:13:49Z",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-30T23:13:49Z",
+      "outcomes": [
+       {
+        "name": "SMU Mustangs",
+        "price": 240
+       },
+       {
+        "name": "UCLA Bruins",
+        "price": -298
+       }
+      ]
+     },
+     {
+      "key": "spreads",
+      "last_update": "2026-12-30T23:13:49Z",
+      "outcomes": [
+       {
+        "name": "SMU Mustangs",
+        "price": -115,
+        "point": 8.5
+       },
+       {
+        "name": "UCLA Bruins",
+        "price": -105,
+        "point": -8.5
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-30T23:13:49Z",
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": -115,
+        "point": 48.5
+       },
+       {
+        "name": "Under",
+        "price": -105,
+        "point": 48.5
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "betrivers",
+    "title": "BetRivers",
+    "last_update": "2026-12-30T23:14:47Z",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-30T23:14:47Z",
+      "outcomes": [
+       {
+        "name": "SMU Mustangs",
+        "price": 230
+       },
+       {
+        "name": "UCLA Bruins",
+        "price": -305
+       }
+      ]
+     },
+     {
+      "key": "spreads",
+      "last_update": "2026-12-30T23:14:47Z",
+      "outcomes": [
+       {
+        "name": "SMU Mustangs",
+        "price": -113,
+        "point": 7.5
+       },
+       {
+        "name": "UCLA Bruins",
+        "price": -110,
+        "point": -7.5
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-30T23:14:47Z",
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": -109,
+        "point": 49.5
+       },
+       {
+        "name": "Under",
+        "price": -113,
+        "point": 49.5
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "betmgm",
+    "title": "BetMGM",
+    "last_update": "2026-12-30T23:14:27Z",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-30T23:14:27Z",
+      "outcomes": [
+       {
+        "name": "SMU Mustangs",
+        "price": 250
+       },
+       {
+        "name": "UCLA Bruins",
+        "price": -300
+       }
+      ]
+     },
+     {
+      "key": "spreads",
+      "last_update": "2026-12-30T23:14:27Z",
+      "outcomes": [
+       {
+        "name": "SMU Mustangs",
+        "price": -108,
+        "point": 8.0
+       },
+       {
+        "name": "UCLA Bruins",
+        "price": -110,
+        "point": -8.0
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-30T23:14:27Z",
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": -110,
+        "point": 48.5
+       },
+       {
+        "name": "Under",
+        "price": -108,
+        "point": 48.5
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "6fb5560b2b032d7240a494cbc5000df2",
+  "sport_key": "americanfootball_ncaaf",
+  "sport_title": "NCAAF",
+  "commence_time": "2026-12-31T20:45:00Z",
+  "home_team": "Ole Miss Rebels",
+  "away_team": "USC Trojans",
+  "bookmakers": [
+   {
+    "key": "fanduel",
+    "title": "FanDuel",
+    "last_update": "2026-12-30T23:14:45Z",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-30T23:14:45Z",
+      "outcomes": [
+       {
+        "name": "Ole Miss Rebels",
+        "price": -166
+       },
+       {
+        "name": "USC Trojans",
+        "price": 138
+       }
+      ]
+     },
+     {
+      "key": "spreads",
+      "last_update": "2026-12-30T23:14:45Z",
+      "outcomes": [
+       {
+        "name": "Ole Miss Rebels",
+        "price": -104,
+        "point": -3.5
+       },
+       {
+        "name": "USC Trojans",
+        "price": -116,
+        "point": 3.5
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-30T23:14:45Z",
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": -112,
+        "point": 68.5
+       },
+       {
+        "name": "Under",
+        "price": -108,
+        "point": 68.5
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "betonlineag",
+    "title": "BetOnline.ag",
+    "last_update": "2026-12-30T23:14:45Z",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-30T23:14:45Z",
+      "outcomes": [
+       {
+        "name": "Ole Miss Rebels",
+        "price": -165
+       },
+       {
+        "name": "USC Trojans",
+        "price": 145
+       }
+      ]
+     },
+     {
+      "key": "spreads",
+      "last_update": "2026-12-30T23:14:45Z",
+      "outcomes": [
+       {
+        "name": "Ole Miss Rebels",
+        "price": -105,
+        "point": -3.5
+       },
+       {
+        "name": "USC Trojans",
+        "price": -115,
+        "point": 3.5
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-30T23:14:45Z",
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": -105,
+        "point": 69.0
+       },
+       {
+        "name": "Under",
+        "price": -115,
+        "point": 69.0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "betus",
+    "title": "BetUS",
+    "last_update": "2026-12-30T23:14:31Z",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-30T23:14:31Z",
+      "outcomes": [
+       {
+        "name": "Ole Miss Rebels",
+        "price": -165
+       },
+       {
+        "name": "USC Trojans",
+        "price": 142
+       }
+      ]
+     },
+     {
+      "key": "spreads",
+      "last_update": "2026-12-30T23:14:31Z",
+      "outcomes": [
+       {
+        "name": "Ole Miss Rebels",
+        "price": -105,
+        "point": -3.5
+       },
+       {
+        "name": "USC Trojans",
+        "price": -115,
+        "point": 3.5
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-30T23:14:31Z",
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": -105,
+        "point": 69.0
+       },
+       {
+        "name": "Under",
+        "price": -115,
+        "point": 69.0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "betrivers",
+    "title": "BetRivers",
+    "last_update": "2026-12-30T23:14:47Z",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-30T23:14:47Z",
+      "outcomes": [
+       {
+        "name": "Ole Miss Rebels",
+        "price": -186
+       },
+       {
+        "name": "USC Trojans",
+        "price": 148
+       }
+      ]
+     },
+     {
+      "key": "spreads",
+      "last_update": "2026-12-30T23:14:47Z",
+      "outcomes": [
+       {
+        "name": "Ole Miss Rebels",
+        "price": -103,
+        "point": -3.5
+       },
+       {
+        "name": "USC Trojans",
+        "price": -122,
+        "point": 3.5
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-30T23:14:47Z",
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": -108,
+        "point": 68.5
+       },
+       {
+        "name": "Under",
+        "price": -115,
+        "point": 68.5
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "bovada",
+    "title": "Bovada",
+    "last_update": "2026-12-30T23:14:31Z",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-30T23:14:31Z",
+      "outcomes": [
+       {
+        "name": "Ole Miss Rebels",
+        "price": -180
+       },
+       {
+        "name": "USC Trojans",
+        "price": 155
+       }
+      ]
+     },
+     {
+      "key": "spreads",
+      "last_update": "2026-12-30T23:14:31Z",
+      "outcomes": [
+       {
+        "name": "Ole Miss Rebels",
+        "price": -110,
+        "point": -3.5
+       },
+       {
+        "name": "USC Trojans",
+        "price": -110,
+        "point": 3.5
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-30T23:14:31Z",
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": -112,
+        "point": 68.5
+       },
+       {
+        "name": "Under",
+        "price": -108,
+        "point": 68.5
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "draftkings",
+    "title": "DraftKings",
+    "last_update": "2026-12-30T23:13:49Z",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-30T23:13:49Z",
+      "outcomes": [
+       {
+        "name": "Ole Miss Rebels",
+        "price": -175
+       },
+       {
+        "name": "USC Trojans",
+        "price": 145
+       }
+      ]
+     },
+     {
+      "key": "spreads",
+      "last_update": "2026-12-30T23:13:49Z",
+      "outcomes": [
+       {
+        "name": "Ole Miss Rebels",
+        "price": -105,
+        "point": -3.5
+       },
+       {
+        "name": "USC Trojans",
+        "price": -115,
+        "point": 3.5
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-30T23:13:49Z",
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": -110,
+        "point": 68.5
+       },
+       {
+        "name": "Under",
+        "price": -110,
+        "point": 68.5
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "betmgm",
+    "title": "BetMGM",
+    "last_update": "2026-12-30T23:14:27Z",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-30T23:14:27Z",
+      "outcomes": [
+       {
+        "name": "Ole Miss Rebels",
+        "price": -175
+       },
+       {
+        "name": "USC Trojans",
+        "price": 145
+       }
+      ]
+     },
+     {
+      "key": "spreads",
+      "last_update": "2026-12-30T23:14:27Z",
+      "outcomes": [
+       {
+        "name": "Ole Miss Rebels",
+        "price": -105,
+        "point": -3.5
+       },
+       {
+        "name": "USC Trojans",
+        "price": -112,
+        "point": 3.5
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-30T23:14:27Z",
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": -110,
+        "point": 68.5
+       },
+       {
+        "name": "Under",
+        "price": -108,
+        "point": 68.5
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ed40f38985b21820efafde652ce12530",
+  "sport_key": "americanfootball_ncaaf",
+  "sport_title": "NCAAF",
+  "commence_time": "2027-01-01T00:30:00Z",
+  "home_team": "Missouri Tigers",
+  "away_team": "Baylor Bears",
+  "bookmakers": [
+   {
+    "key": "fanduel",
+    "title": "FanDuel",
+    "last_update": "2026-12-30T23:14:45Z",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-30T23:14:45Z",
+      "outcomes": [
+       {
+        "name": "Baylor Bears",
+        "price": 125
+       },
+       {
+        "name": "Missouri Tigers",
+        "price": -150
+       }
+      ]
+     },
+     {
+      "key": "spreads",
+      "last_update": "2026-12-30T23:14:45Z",
+      "outcomes": [
+       {
+        "name": "Baylor Bears",
+        "price": 100,
+        "point": 2.5
+       },
+       {
+        "name": "Missouri Tigers",
+        "price": -120,
+        "point": -2.5
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-30T23:14:45Z",
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": 100,
+        "point": 43.5
+       },
+       {
+        "name": "Under",
+        "price": -120,
+        "point": 43.5
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "lowvig",
+    "title": "LowVig.ag",
+    "last_update": "2026-12-30T23:14:18Z",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-30T23:14:18Z",
+      "outcomes": [
+       {
+        "name": "Baylor Bears",
+        "price": 125
+       },
+       {
+        "name": "Missouri Tigers",
+        "price": -145
+       }
+      ]
+     },
+     {
+      "key": "spreads",
+      "last_update": "2026-12-30T23:14:18Z",
+      "outcomes": [
+       {
+        "name": "Baylor Bears",
+        "price": 104,
+        "point": 2.5
+       },
+       {
+        "name": "Missouri Tigers",
+        "price": -116,
+        "point": -2.5
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-30T23:14:18Z",
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": -113,
+        "point": 42.5
+       },
+       {
+        "name": "Under",
+        "price": -104,
+        "point": 42.5
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "betonlineag",
+    "title": "BetOnline.ag",
+    "last_update": "2026-12-30T23:14:45Z",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-30T23:14:45Z",
+      "outcomes": [
+       {
+        "name": "Baylor Bears",
+        "price": 125
+       },
+       {
+        "name": "Missouri Tigers",
+        "price": -145
+       }
+      ]
+     },
+     {
+      "key": "spreads",
+      "last_update": "2026-12-30T23:14:45Z",
+      "outcomes": [
+       {
+        "name": "Baylor Bears",
+        "price": 100,
+        "point": 2.5
+       },
+       {
+        "name": "Missouri Tigers",
+        "price": -120,
+        "point": -2.5
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-30T23:14:45Z",
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": -114,
+        "point": 42.5
+       },
+       {
+        "name": "Under",
+        "price": -106,
+        "point": 42.5
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "betus",
+    "title": "BetUS",
+    "last_update": "2026-12-30T23:14:31Z",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-30T23:14:31Z",
+      "outcomes": [
+       {
+        "name": "Baylor Bears",
+        "price": 125
+       },
+       {
+        "name": "Missouri Tigers",
+        "price": -145
+       }
+      ]
+     },
+     {
+      "key": "spreads",
+      "last_update": "2026-12-30T23:14:31Z",
+      "outcomes": [
+       {
+        "name": "Baylor Bears",
+        "price": -120,
+        "point": 3.0
+       },
+       {
+        "name": "Missouri Tigers",
+        "price": 100,
+        "point": -3.0
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-30T23:14:31Z",
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": -110,
+        "point": 43.0
+       },
+       {
+        "name": "Under",
+        "price": -110,
+        "point": 43.0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "bovada",
+    "title": "Bovada",
+    "last_update": "2026-12-30T23:14:31Z",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-30T23:14:31Z",
+      "outcomes": [
+       {
+        "name": "Baylor Bears",
+        "price": 122
+       },
+       {
+        "name": "Missouri Tigers",
+        "price": -142
+       }
+      ]
+     },
+     {
+      "key": "spreads",
+      "last_update": "2026-12-30T23:14:31Z",
+      "outcomes": [
+       {
+        "name": "Baylor Bears",
+        "price": -117,
+        "point": 3.0
+       },
+       {
+        "name": "Missouri Tigers",
+        "price": -103,
+        "point": -3.0
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-30T23:14:31Z",
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": -110,
+        "point": 42.5
+       },
+       {
+        "name": "Under",
+        "price": -110,
+        "point": 42.5
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "draftkings",
+    "title": "DraftKings",
+    "last_update": "2026-12-30T23:13:49Z",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-30T23:13:49Z",
+      "outcomes": [
+       {
+        "name": "Baylor Bears",
+        "price": 120
+       },
+       {
+        "name": "Missouri Tigers",
+        "price": -142
+       }
+      ]
+     },
+     {
+      "key": "spreads",
+      "last_update": "2026-12-30T23:13:49Z",
+      "outcomes": [
+       {
+        "name": "Baylor Bears",
+        "price": -105,
+        "point": 2.5
+       },
+       {
+        "name": "Missouri Tigers",
+        "price": -115,
+        "point": -2.5
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-30T23:13:49Z",
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": -105,
+        "point": 43.5
+       },
+       {
+        "name": "Under",
+        "price": -115,
+        "point": 43.5
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "betrivers",
+    "title": "BetRivers",
+    "last_update": "2026-12-30T23:14:47Z",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-30T23:14:47Z",
+      "outcomes": [
+       {
+        "name": "Baylor Bears",
+        "price": 130
+       },
+       {
+        "name": "Missouri Tigers",
+        "price": -162
+       }
+      ]
+     },
+     {
+      "key": "spreads",
+      "last_update": "2026-12-30T23:14:47Z",
+      "outcomes": [
+       {
+        "name": "Baylor Bears",
+        "price": 100,
+        "point": 2.5
+       },
+       {
+        "name": "Missouri Tigers",
+        "price": -122,
+        "point": -2.5
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-30T23:14:47Z",
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": -114,
+        "point": 42.5
+       },
+       {
+        "name": "Under",
+        "price": -109,
+        "point": 42.5
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "betmgm",
+    "title": "BetMGM",
+    "last_update": "2026-12-30T23:14:27Z",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-30T23:14:27Z",
+      "outcomes": [
+       {
+        "name": "Baylor Bears",
+        "price": 120
+       },
+       {
+        "name": "Missouri Tigers",
+        "price": -145
+       }
+      ]
+     },
+     {
+      "key": "spreads",
+      "last_update": "2026-12-30T23:14:27Z",
+      "outcomes": [
+       {
+        "name": "Baylor Bears",
+        "price": -115,
+        "point": 3.0
+       },
+       {
+        "name": "Missouri Tigers",
+        "price": -105,
+        "point": -3.0
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-30T23:14:27Z",
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": -105,
+        "point": 43.5
+       },
+       {
+        "name": "Under",
+        "price": -112,
+        "point": 43.5
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "366e07cb355b054b5747aa173e789f93",
+  "sport_key": "americanfootball_ncaaf",
+  "sport_title": "NCAAF",
+  "commence_time": "2027-01-01T17:00:00Z",
+  "home_team": "Notre Dame Fighting Irish",
+  "away_team": "Iowa Hawkeyes",
+  "bookmakers": [
+   {
+    "key": "draftkings",
+    "title": "DraftKings",
+    "last_update": "2026-12-30T23:13:49Z",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-30T23:13:49Z",
+      "outcomes": [
+       {
+        "name": "Iowa Hawkeyes",
+        "price": 310
+       },
+       {
+        "name": "Notre Dame Fighting Irish",
+        "price": -395
+       }
+      ]
+     },
+     {
+      "key": "spreads",
+      "last_update": "2026-12-30T23:13:49Z",
+      "outcomes": [
+       {
+        "name": "Iowa Hawkeyes",
+        "price": -105,
+        "point": 10.0
+       },
+       {
+        "name": "Notre Dame Fighting Irish",
+        "price": -115,
+        "point": -10.0
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-30T23:13:49Z",
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": -118,
+        "point": 43.5
+       },
+       {
+        "name": "Under",
+        "price": -102,
+        "point": 43.5
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "lowvig",
+    "title": "LowVig.ag",
+    "last_update": "2026-12-30T23:14:18Z",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-30T23:14:18Z",
+      "outcomes": [
+       {
+        "name": "Iowa Hawkeyes",
+        "price": 313
+       },
+       {
+        "name": "Notre Dame Fighting Irish",
+        "price": -395
+       }
+      ]
+     },
+     {
+      "key": "spreads",
+      "last_update": "2026-12-30T23:14:18Z",
+      "outcomes": [
+       {
+        "name": "Iowa Hawkeyes",
+        "price": -109,
+        "point": 10.5
+       },
+       {
+        "name": "Notre Dame Fighting Irish",
+        "price": -103,
+        "point": -10.5
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-30T23:14:18Z",
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": -108,
+        "point": 44.0
+       },
+       {
+        "name": "Under",
+        "price": -108,
+        "point": 44.0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "betonlineag",
+    "title": "BetOnline.ag",
+    "last_update": "2026-12-30T23:14:45Z",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-30T23:14:45Z",
+      "outcomes": [
+       {
+        "name": "Iowa Hawkeyes",
+        "price": 313
+       },
+       {
+        "name": "Notre Dame Fighting Irish",
+        "price": -395
+       }
+      ]
+     },
+     {
+      "key": "spreads",
+      "last_update": "2026-12-30T23:14:45Z",
+      "outcomes": [
+       {
+        "name": "Iowa Hawkeyes",
+        "price": -112,
+        "point": 10.5
+       },
+       {
+        "name": "Notre Dame Fighting Irish",
+        "price": -108,
+        "point": -10.5
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-30T23:14:45Z",
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": -110,
+        "point": 44.0
+       },
+       {
+        "name": "Under",
+        "price": -110,
+        "point": 44.0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "fanduel",
+    "title": "FanDuel",
+    "last_update": "2026-12-30T23:14:45Z",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-30T23:14:45Z",
+      "outcomes": [
+       {
+        "name": "Iowa Hawkeyes",
+        "price": 330
+       },
+       {
+        "name": "Notre Dame Fighting Irish",
+        "price": -430
+       }
+      ]
+     },
+     {
+      "key": "spreads",
+      "last_update": "2026-12-30T23:14:45Z",
+      "outcomes": [
+       {
+        "name": "Iowa Hawkeyes",
+        "price": -116,
+        "point": 10.5
+       },
+       {
+        "name": "Notre Dame Fighting Irish",
+        "price": -104,
+        "point": -10.5
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-30T23:14:45Z",
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": -104,
+        "point": 44.5
+       },
+       {
+        "name": "Under",
+        "price": -116,
+        "point": 44.5
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "bovada",
+    "title": "Bovada",
+    "last_update": "2026-12-30T23:14:31Z",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-30T23:14:31Z",
+      "outcomes": [
+       {
+        "name": "Iowa Hawkeyes",
+        "price": 310
+       },
+       {
+        "name": "Notre Dame Fighting Irish",
+        "price": -400
+       }
+      ]
+     },
+     {
+      "key": "spreads",
+      "last_update": "2026-12-30T23:14:31Z",
+      "outcomes": [
+       {
+        "name": "Iowa Hawkeyes",
+        "price": -112,
+        "point": 10.5
+       },
+       {
+        "name": "Notre Dame Fighting Irish",
+        "price": -108,
+        "point": -10.5
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-30T23:14:31Z",
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": -108,
+        "point": 43.5
+       },
+       {
+        "name": "Under",
+        "price": -112,
+        "point": 43.5
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "betrivers",
+    "title": "BetRivers",
+    "last_update": "2026-12-30T23:14:47Z",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-30T23:14:47Z",
+      "outcomes": [
+       {
+        "name": "Iowa Hawkeyes",
+        "price": 325
+       },
+       {
+        "name": "Notre Dame Fighting Irish",
+        "price": -455
+       }
+      ]
+     },
+     {
+      "key": "spreads",
+      "last_update": "2026-12-30T23:14:47Z",
+      "outcomes": [
+       {
+        "name": "Iowa Hawkeyes",
+        "price": -113,
+        "point": 10.0
+       },
+       {
+        "name": "Notre Dame Fighting Irish",
+        "price": -110,
+        "point": -10.0
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-30T23:14:47Z",
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": -105,
+        "point": 44.5
+       },
+       {
+        "name": "Under",
+        "price": -120,
+        "point": 44.5
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "betmgm",
+    "title": "BetMGM",
+    "last_update": "2026-12-30T23:14:27Z",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-30T23:14:27Z",
+      "outcomes": [
+       {
+        "name": "Iowa Hawkeyes",
+        "price": 320
+       },
+       {
+        "name": "Notre Dame Fighting Irish",
+        "price": -425
+       }
+      ]
+     },
+     {
+      "key": "spreads",
+      "last_update": "2026-12-30T23:14:27Z",
+      "outcomes": [
+       {
+        "name": "Iowa Hawkeyes",
+        "price": -105,
+        "point": 10.0
+       },
+       {
+        "name": "Notre Dame Fighting Irish",
+        "price": -112,
+        "point": -10.0
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-30T23:14:27Z",
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": -102,
+        "point": 44.5
+       },
+       {
+        "name": "Under",
+        "price": -118,
+        "point": 44.5
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "betus",
+    "title": "BetUS",
+    "last_update": "2026-12-30T23:14:31Z",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-30T23:14:31Z",
+      "outcomes": [
+       {
+        "name": "Iowa Hawkeyes",
+        "price": 317
+       },
+       {
+        "name": "Notre Dame Fighting Irish",
+        "price": -395
+       }
+      ]
+     },
+     {
+      "key": "spreads",
+      "last_update": "2026-12-30T23:14:31Z",
+      "outcomes": [
+       {
+        "name": "Iowa Hawkeyes",
+        "price": -105,
+        "point": 10.0
+       },
+       {
+        "name": "Notre Dame Fighting Irish",
+        "price": -115,
+        "point": -10.0
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-30T23:14:31Z",
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": -110,
+        "point": 44.0
+       },
+       {
+        "name": "Under",
+        "price": -110,
+        "point": 44.0
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "876cebe00ff18f156e21963b04d2db57",
+  "sport_key": "americanfootball_ncaaf",
+  "sport_title": "NCAAF",
+  "commence_time": "2027-01-01T21:00:00Z",
+  "home_team": "Georgia Bulldogs",
+  "away_team": "BYU Cougars",
+  "bookmakers": [
+   {
+    "key": "draftkings",
+    "title": "DraftKings",
+    "last_update": "2026-12-30T23:13:49Z",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-30T23:13:49Z",
+      "outcomes": [
+       {
+        "name": "BYU Cougars",
+        "price": 600
+       },
+       {
+        "name": "Georgia Bulldogs",
+        "price": -900
+       }
+      ]
+     },
+     {
+      "key": "spreads",
+      "last_update": "2026-12-30T23:13:49Z",
+      "outcomes": [
+       {
+        "name": "BYU Cougars",
+        "price": -115,
+        "point": 17.5
+       },
+       {
+        "name": "Georgia Bulldogs",
+        "price": -105,
+        "point": -17.5
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-30T23:13:49Z",
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": -112,
+        "point": 49.5
+       },
+       {
+        "name": "Under",
+        "price": -108,
+        "point": 49.5
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "betonlineag",
+    "title": "BetOnline.ag",
+    "last_update": "2026-12-30T23:14:45Z",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-30T23:14:45Z",
+      "outcomes": [
+       {
+        "name": "BYU Cougars",
+        "price": 598
+       },
+       {
+        "name": "Georgia Bulldogs",
+        "price": -875
+       }
+      ]
+     },
+     {
+      "key": "spreads",
+      "last_update": "2026-12-30T23:14:45Z",
+      "outcomes": [
+       {
+        "name": "BYU Cougars",
+        "price": -110,
+        "point": 17.5
+       },
+       {
+        "name": "Georgia Bulldogs",
+        "price": -110,
+        "point": -17.5
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-30T23:14:45Z",
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": -115,
+        "point": 49.0
+       },
+       {
+        "name": "Under",
+        "price": -105,
+        "point": 49.0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "lowvig",
+    "title": "LowVig.ag",
+    "last_update": "2026-12-30T23:14:18Z",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-30T23:14:18Z",
+      "outcomes": [
+       {
+        "name": "BYU Cougars",
+        "price": 598
+       },
+       {
+        "name": "Georgia Bulldogs",
+        "price": -875
+       }
+      ]
+     },
+     {
+      "key": "spreads",
+      "last_update": "2026-12-30T23:14:18Z",
+      "outcomes": [
+       {
+        "name": "BYU Cougars",
+        "price": -106,
+        "point": 17.5
+       },
+       {
+        "name": "Georgia Bulldogs",
+        "price": -106,
+        "point": -17.5
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-30T23:14:18Z",
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": -114,
+        "point": 49.0
+       },
+       {
+        "name": "Under",
+        "price": -103,
+        "point": 49.0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "fanduel",
+    "title": "FanDuel",
+    "last_update": "2026-12-30T23:14:45Z",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-30T23:14:45Z",
+      "outcomes": [
+       {
+        "name": "BYU Cougars",
+        "price": 660
+       },
+       {
+        "name": "Georgia Bulldogs",
+        "price": -1050
+       }
+      ]
+     },
+     {
+      "key": "spreads",
+      "last_update": "2026-12-30T23:14:45Z",
+      "outcomes": [
+       {
+        "name": "BYU Cougars",
+        "price": -112,
+        "point": 17.5
+       },
+       {
+        "name": "Georgia Bulldogs",
+        "price": -108,
+        "point": -17.5
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-30T23:14:45Z",
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": -116,
+        "point": 49.5
+       },
+       {
+        "name": "Under",
+        "price": -104,
+        "point": 49.5
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "bovada",
+    "title": "Bovada",
+    "last_update": "2026-12-30T23:14:31Z",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-30T23:14:31Z",
+      "outcomes": [
+       {
+        "name": "BYU Cougars",
+        "price": 575
+       },
+       {
+        "name": "Georgia Bulldogs",
+        "price": -875
+       }
+      ]
+     },
+     {
+      "key": "spreads",
+      "last_update": "2026-12-30T23:14:31Z",
+      "outcomes": [
+       {
+        "name": "BYU Cougars",
+        "price": -108,
+        "point": 17.5
+       },
+       {
+        "name": "Georgia Bulldogs",
+        "price": -112,
+        "point": -17.5
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-30T23:14:31Z",
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": -115,
+        "point": 50.0
+       },
+       {
+        "name": "Under",
+        "price": -105,
+        "point": 50.0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "betrivers",
+    "title": "BetRivers",
+    "last_update": "2026-12-30T23:14:47Z",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-30T23:14:47Z",
+      "outcomes": [
+       {
+        "name": "BYU Cougars",
+        "price": 650
+       },
+       {
+        "name": "Georgia Bulldogs",
+        "price": -1115
+       }
+      ]
+     },
+     {
+      "key": "spreads",
+      "last_update": "2026-12-30T23:14:47Z",
+      "outcomes": [
+       {
+        "name": "BYU Cougars",
+        "price": -110,
+        "point": 17.0
+       },
+       {
+        "name": "Georgia Bulldogs",
+        "price": -113,
+        "point": -17.0
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-30T23:14:47Z",
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": -113,
+        "point": 49.5
+       },
+       {
+        "name": "Under",
+        "price": -110,
+        "point": 49.5
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "betmgm",
+    "title": "BetMGM",
+    "last_update": "2026-12-30T23:14:27Z",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-30T23:14:27Z",
+      "outcomes": [
+       {
+        "name": "BYU Cougars",
+        "price": 650
+       },
+       {
+        "name": "Georgia Bulldogs",
+        "price": -900
+       }
+      ]
+     },
+     {
+      "key": "spreads",
+      "last_update": "2026-12-30T23:14:27Z",
+      "outcomes": [
+       {
+        "name": "BYU Cougars",
+        "price": -110,
+        "point": 17.5
+       },
+       {
+        "name": "Georgia Bulldogs",
+        "price": -108,
+        "point": -17.5
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-30T23:14:27Z",
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": -112,
+        "point": 49.5
+       },
+       {
+        "name": "Under",
+        "price": -105,
+        "point": 49.5
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "betus",
+    "title": "BetUS",
+    "last_update": "2026-12-30T23:14:31Z",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-30T23:14:31Z",
+      "outcomes": [
+       {
+        "name": "BYU Cougars",
+        "price": 595
+       },
+       {
+        "name": "Georgia Bulldogs",
+        "price": -875
+       }
+      ]
+     },
+     {
+      "key": "spreads",
+      "last_update": "2026-12-30T23:14:31Z",
+      "outcomes": [
+       {
+        "name": "BYU Cougars",
+        "price": -110,
+        "point": 17.5
+       },
+       {
+        "name": "Georgia Bulldogs",
+        "price": -110,
+        "point": -17.5
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-30T23:14:31Z",
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": -115,
+        "point": 49.0
+       },
+       {
+        "name": "Under",
+        "price": -105,
+        "point": 49.0
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "5baeead62b33b3045724e68cfa228992",
+  "sport_key": "americanfootball_ncaaf",
+  "sport_title": "NCAAF",
+  "commence_time": "2027-01-02T01:00:00Z",
+  "home_team": "Wake Forest Demon Deacons",
+  "away_team": "Texas Longhorns",
+  "bookmakers": [
+   {
+    "key": "draftkings",
+    "title": "DraftKings",
+    "last_update": "2026-12-30T23:13:49Z",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-30T23:13:49Z",
+      "outcomes": [
+       {
+        "name": "Texas Longhorns",
+        "price": -175
+       },
+       {
+        "name": "Wake Forest Demon Deacons",
+        "price": 145
+       }
+      ]
+     },
+     {
+      "key": "spreads",
+      "last_update": "2026-12-30T23:13:49Z",
+      "outcomes": [
+       {
+        "name": "Texas Longhorns",
+        "price": -105,
+        "point": -3.5
+       },
+       {
+        "name": "Wake Forest Demon Deacons",
+        "price": -115,
+        "point": 3.5
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-30T23:13:49Z",
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": -115,
+        "point": 43.5
+       },
+       {
+        "name": "Under",
+        "price": -105,
+        "point": 43.5
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "betonlineag",
+    "title": "BetOnline.ag",
+    "last_update": "2026-12-30T23:14:45Z",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-30T23:14:45Z",
+      "outcomes": [
+       {
+        "name": "Texas Longhorns",
+        "price": -168
+       },
+       {
+        "name": "Wake Forest Demon Deacons",
+        "price": 148
+       }
+      ]
+     },
+     {
+      "key": "spreads",
+      "last_update": "2026-12-30T23:14:45Z",
+      "outcomes": [
+       {
+        "name": "Texas Longhorns",
+        "price": -104,
+        "point": -3.5
+       },
+       {
+        "name": "Wake Forest Demon Deacons",
+        "price": -116,
+        "point": 3.5
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-30T23:14:45Z",
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": -105,
+        "point": 44.0
+       },
+       {
+        "name": "Under",
+        "price": -115,
+        "point": 44.0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "lowvig",
+    "title": "LowVig.ag",
+    "last_update": "2026-12-30T23:14:18Z",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-30T23:14:18Z",
+      "outcomes": [
+       {
+        "name": "Texas Longhorns",
+        "price": -168
+       },
+       {
+        "name": "Wake Forest Demon Deacons",
+        "price": 148
+       }
+      ]
+     },
+     {
+      "key": "spreads",
+      "last_update": "2026-12-30T23:14:18Z",
+      "outcomes": [
+       {
+        "name": "Texas Longhorns",
+        "price": 100,
+        "point": -3.5
+       },
+       {
+        "name": "Wake Forest Demon Deacons",
+        "price": -112,
+        "point": 3.5
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-30T23:14:18Z",
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": -103,
+        "point": 44.0
+       },
+       {
+        "name": "Under",
+        "price": -114,
+        "point": 44.0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "fanduel",
+    "title": "FanDuel",
+    "last_update": "2026-12-30T23:14:45Z",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-30T23:14:45Z",
+      "outcomes": [
+       {
+        "name": "Texas Longhorns",
+        "price": -162
+       },
+       {
+        "name": "Wake Forest Demon Deacons",
+        "price": 134
+       }
+      ]
+     },
+     {
+      "key": "spreads",
+      "last_update": "2026-12-30T23:14:45Z",
+      "outcomes": [
+       {
+        "name": "Texas Longhorns",
+        "price": -104,
+        "point": -3.5
+       },
+       {
+        "name": "Wake Forest Demon Deacons",
+        "price": -116,
+        "point": 3.5
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-30T23:14:45Z",
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": -110,
+        "point": 43.5
+       },
+       {
+        "name": "Under",
+        "price": -110,
+        "point": 43.5
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "bovada",
+    "title": "Bovada",
+    "last_update": "2026-12-30T23:14:31Z",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-30T23:14:31Z",
+      "outcomes": [
+       {
+        "name": "Texas Longhorns",
+        "price": -170
+       },
+       {
+        "name": "Wake Forest Demon Deacons",
+        "price": 145
+       }
+      ]
+     },
+     {
+      "key": "spreads",
+      "last_update": "2026-12-30T23:14:31Z",
+      "outcomes": [
+       {
+        "name": "Texas Longhorns",
+        "price": -105,
+        "point": -3.5
+       },
+       {
+        "name": "Wake Forest Demon Deacons",
+        "price": -115,
+        "point": 3.5
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-30T23:14:31Z",
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": -112,
+        "point": 44.0
+       },
+       {
+        "name": "Under",
+        "price": -108,
+        "point": 44.0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "betrivers",
+    "title": "BetRivers",
+    "last_update": "2026-12-30T23:14:47Z",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-30T23:14:47Z",
+      "outcomes": [
+       {
+        "name": "Texas Longhorns",
+        "price": -190
+       },
+       {
+        "name": "Wake Forest Demon Deacons",
+        "price": 150
+       }
+      ]
+     },
+     {
+      "key": "spreads",
+      "last_update": "2026-12-30T23:14:47Z",
+      "outcomes": [
+       {
+        "name": "Texas Longhorns",
+        "price": -112,
+        "point": -3.5
+       },
+       {
+        "name": "Wake Forest Demon Deacons",
+        "price": -112,
+        "point": 3.5
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-30T23:14:47Z",
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": -112,
+        "point": 43.5
+       },
+       {
+        "name": "Under",
+        "price": -112,
+        "point": 43.5
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "betus",
+    "title": "BetUS",
+    "last_update": "2026-12-30T23:14:31Z",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-30T23:14:31Z",
+      "outcomes": [
+       {
+        "name": "Texas Longhorns",
+        "price": -170
+       },
+       {
+        "name": "Wake Forest Demon Deacons",
+        "price": 146
+       }
+      ]
+     },
+     {
+      "key": "spreads",
+      "last_update": "2026-12-30T23:14:31Z",
+      "outcomes": [
+       {
+        "name": "Texas Longhorns",
+        "price": -105,
+        "point": -3.5
+       },
+       {
+        "name": "Wake Forest Demon Deacons",
+        "price": -115,
+        "point": 3.5
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-30T23:14:31Z",
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": -110,
+        "point": 43.5
+       },
+       {
+        "name": "Under",
+        "price": -110,
+        "point": 43.5
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "betmgm",
+    "title": "BetMGM",
+    "last_update": "2026-12-30T23:14:27Z",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-30T23:14:27Z",
+      "outcomes": [
+       {
+        "name": "Texas Longhorns",
+        "price": -165
+       },
+       {
+        "name": "Wake Forest Demon Deacons",
+        "price": 140
+       }
+      ]
+     },
+     {
+      "key": "spreads",
+      "last_update": "2026-12-30T23:14:27Z",
+      "outcomes": [
+       {
+        "name": "Texas Longhorns",
+        "price": -102,
+        "point": -3.5
+       },
+       {
+        "name": "Wake Forest Demon Deacons",
+        "price": -115,
+        "point": 3.5
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-30T23:14:27Z",
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": -112,
+        "point": 43.5
+       },
+       {
+        "name": "Under",
+        "price": -105,
+        "point": 43.5
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "497a309c88d6879588346836f8b74c4f",
+  "sport_key": "americanfootball_ncaaf",
+  "sport_title": "NCAAF",
+  "commence_time": "2027-01-02T17:00:00Z",
+  "home_team": "Wisconsin Badgers",
+  "away_team": "Oklahoma Sooners",
+  "bookmakers": [
+   {
+    "key": "fanduel",
+    "title": "FanDuel",
+    "last_update": "2026-12-30T23:14:45Z",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-30T23:14:45Z",
+      "outcomes": [
+       {
+        "name": "Oklahoma Sooners",
+        "price": -140
+       },
+       {
+        "name": "Wisconsin Badgers",
+        "price": 116
+       }
+      ]
+     },
+     {
+      "key": "spreads",
+      "last_update": "2026-12-30T23:14:45Z",
+      "outcomes": [
+       {
+        "name": "Oklahoma Sooners",
+        "price": -112,
+        "point": -2.5
+       },
+       {
+        "name": "Wisconsin Badgers",
+        "price": -110,
+        "point": 2.5
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-30T23:14:45Z",
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": -106,
+        "point": 38.5
+       },
+       {
+        "name": "Under",
+        "price": -114,
+        "point": 38.5
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "betonlineag",
+    "title": "BetOnline.ag",
+    "last_update": "2026-12-30T23:14:45Z",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-30T23:14:45Z",
+      "outcomes": [
+       {
+        "name": "Oklahoma Sooners",
+        "price": -140
+       },
+       {
+        "name": "Wisconsin Badgers",
+        "price": 120
+       }
+      ]
+     },
+     {
+      "key": "spreads",
+      "last_update": "2026-12-30T23:14:45Z",
+      "outcomes": [
+       {
+        "name": "Oklahoma Sooners",
+        "price": -115,
+        "point": -2.5
+       },
+       {
+        "name": "Wisconsin Badgers",
+        "price": -105,
+        "point": 2.5
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-30T23:14:45Z",
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": -110,
+        "point": 38.5
+       },
+       {
+        "name": "Under",
+        "price": -110,
+        "point": 38.5
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "lowvig",
+    "title": "LowVig.ag",
+    "last_update": "2026-12-30T23:14:18Z",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-30T23:14:18Z",
+      "outcomes": [
+       {
+        "name": "Oklahoma Sooners",
+        "price": -140
+       },
+       {
+        "name": "Wisconsin Badgers",
+        "price": 120
+       }
+      ]
+     },
+     {
+      "key": "spreads",
+      "last_update": "2026-12-30T23:14:18Z",
+      "outcomes": [
+       {
+        "name": "Oklahoma Sooners",
+        "price": -111,
+        "point": -2.5
+       },
+       {
+        "name": "Wisconsin Badgers",
+        "price": -101,
+        "point": 2.5
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-30T23:14:18Z",
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": -108,
+        "point": 38.5
+       },
+       {
+        "name": "Under",
+        "price": -108,
+        "point": 38.5
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "betus",
+    "title": "BetUS",
+    "last_update": "2026-12-30T23:14:31Z",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-30T23:14:31Z",
+      "outcomes": [
+       {
+        "name": "Oklahoma Sooners",
+        "price": -140
+       },
+       {
+        "name": "Wisconsin Badgers",
+        "price": 120
+       }
+      ]
+     },
+     {
+      "key": "spreads",
+      "last_update": "2026-12-30T23:14:31Z",
+      "outcomes": [
+       {
+        "name": "Oklahoma Sooners",
+        "price": -115,
+        "point": -2.5
+       },
+       {
+        "name": "Wisconsin Badgers",
+        "price": -105,
+        "point": 2.5
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-30T23:14:31Z",
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": -110,
+        "point": 38.5
+       },
+       {
+        "name": "Under",
+        "price": -110,
+        "point": 38.5
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "bovada",
+    "title": "Bovada",
+    "last_update": "2026-12-30T23:14:31Z",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-30T23:14:31Z",
+      "outcomes": [
+       {
+        "name": "Oklahoma Sooners",
+        "price": -145
+       },
+       {
+        "name": "Wisconsin Badgers",
+        "price": 125
+       }
+      ]
+     },
+     {
+      "key": "spreads",
+      "last_update": "2026-12-30T23:14:31Z",
+      "outcomes": [
+       {
+        "name": "Oklahoma Sooners",
+        "price": -117,
+        "point": -2.5
+       },
+       {
+        "name": "Wisconsin Badgers",
+        "price": -103,
+        "point": 2.5
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-30T23:14:31Z",
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": -108,
+        "point": 38.5
+       },
+       {
+        "name": "Under",
+        "price": -112,
+        "point": 38.5
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "draftkings",
+    "title": "DraftKings",
+    "last_update": "2026-12-30T23:13:49Z",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-30T23:13:49Z",
+      "outcomes": [
+       {
+        "name": "Oklahoma Sooners",
+        "price": -142
+       },
+       {
+        "name": "Wisconsin Badgers",
+        "price": 120
+       }
+      ]
+     },
+     {
+      "key": "spreads",
+      "last_update": "2026-12-30T23:13:49Z",
+      "outcomes": [
+       {
+        "name": "Oklahoma Sooners",
+        "price": -110,
+        "point": -2.5
+       },
+       {
+        "name": "Wisconsin Badgers",
+        "price": -110,
+        "point": 2.5
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-30T23:13:49Z",
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": -105,
+        "point": 38.5
+       },
+       {
+        "name": "Under",
+        "price": -115,
+        "point": 38.5
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "betrivers",
+    "title": "BetRivers",
+    "last_update": "2026-12-30T23:14:47Z",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-30T23:14:47Z",
+      "outcomes": [
+       {
+        "name": "Oklahoma Sooners",
+        "price": -155
+       },
+       {
+        "name": "Wisconsin Badgers",
+        "price": 125
+       }
+      ]
+     },
+     {
+      "key": "spreads",
+      "last_update": "2026-12-30T23:14:47Z",
+      "outcomes": [
+       {
+        "name": "Oklahoma Sooners",
+        "price": -106,
+        "point": -3.0
+       },
+       {
+        "name": "Wisconsin Badgers",
+        "price": -118,
+        "point": 3.0
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-30T23:14:47Z",
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": -112,
+        "point": 37.5
+       },
+       {
+        "name": "Under",
+        "price": -112,
+        "point": 37.5
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "betmgm",
+    "title": "BetMGM",
+    "last_update": "2026-12-30T23:14:27Z",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-30T23:14:27Z",
+      "outcomes": [
+       {
+        "name": "Oklahoma Sooners",
+        "price": -140
+       },
+       {
+        "name": "Wisconsin Badgers",
+        "price": 115
+       }
+      ]
+     },
+     {
+      "key": "spreads",
+      "last_update": "2026-12-30T23:14:27Z",
+      "outcomes": [
+       {
+        "name": "Oklahoma Sooners",
+        "price": -115,
+        "point": -2.5
+       },
+       {
+        "name": "Wisconsin Badgers",
+        "price": -105,
+        "point": 2.5
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-30T23:14:27Z",
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": -108,
+        "point": 38.5
+       },
+       {
+        "name": "Under",
+        "price": -110,
+        "point": 38.5
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "500a7e732e1d2743b1e412c987f7a7be",
+  "sport_key": "americanfootball_ncaaf",
+  "sport_title": "NCAAF",
+  "commence_time": "2027-01-02T20:30:00Z",
+  "home_team": "Louisiana Tech Bulldogs",
+  "away_team": "Memphis Tigers",
+  "bookmakers": [
+   {
+    "key": "fanduel",
+    "title": "FanDuel",
+    "last_update": "2026-12-30T23:14:45Z",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-30T23:14:45Z",
+      "outcomes": [
+       {
+        "name": "Louisiana Tech Bulldogs",
+        "price": 340
+       },
+       {
+        "name": "Memphis Tigers",
+        "price": -450
+       }
+      ]
+     },
+     {
+      "key": "spreads",
+      "last_update": "2026-12-30T23:14:45Z",
+      "outcomes": [
+       {
+        "name": "Louisiana Tech Bulldogs",
+        "price": -108,
+        "point": 10.5
+       },
+       {
+        "name": "Memphis Tigers",
+        "price": -112,
+        "point": -10.5
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-30T23:14:45Z",
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": -114,
+        "point": 55.5
+       },
+       {
+        "name": "Under",
+        "price": -106,
+        "point": 55.5
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "betonlineag",
+    "title": "BetOnline.ag",
+    "last_update": "2026-12-30T23:14:45Z",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-30T23:14:45Z",
+      "outcomes": [
+       {
+        "name": "Louisiana Tech Bulldogs",
+        "price": 320
+       },
+       {
+        "name": "Memphis Tigers",
+        "price": -405
+       }
+      ]
+     },
+     {
+      "key": "spreads",
+      "last_update": "2026-12-30T23:14:45Z",
+      "outcomes": [
+       {
+        "name": "Louisiana Tech Bulldogs",
+        "price": -105,
+        "point": 10.5
+       },
+       {
+        "name": "Memphis Tigers",
+        "price": -115,
+        "point": -10.5
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-30T23:14:45Z",
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": -110,
+        "point": 55.5
+       },
+       {
+        "name": "Under",
+        "price": -110,
+        "point": 55.5
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "lowvig",
+    "title": "LowVig.ag",
+    "last_update": "2026-12-30T23:14:18Z",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-30T23:14:18Z",
+      "outcomes": [
+       {
+        "name": "Louisiana Tech Bulldogs",
+        "price": 320
+       },
+       {
+        "name": "Memphis Tigers",
+        "price": -405
+       }
+      ]
+     },
+     {
+      "key": "spreads",
+      "last_update": "2026-12-30T23:14:18Z",
+      "outcomes": [
+       {
+        "name": "Louisiana Tech Bulldogs",
+        "price": -106,
+        "point": 10.5
+       },
+       {
+        "name": "Memphis Tigers",
+        "price": -106,
+        "point": -10.5
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-30T23:14:18Z",
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": -108,
+        "point": 55.5
+       },
+       {
+        "name": "Under",
+        "price": -108,
+        "point": 55.5
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "betus",
+    "title": "BetUS",
+    "last_update": "2026-12-30T23:14:31Z",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-30T23:14:31Z",
+      "outcomes": [
+       {
+        "name": "Louisiana Tech Bulldogs",
+        "price": 340
+       },
+       {
+        "name": "Memphis Tigers",
+        "price": -435
+       }
+      ]
+     },
+     {
+      "key": "spreads",
+      "last_update": "2026-12-30T23:14:31Z",
+      "outcomes": [
+       {
+        "name": "Louisiana Tech Bulldogs",
+        "price": -105,
+        "point": 10.5
+       },
+       {
+        "name": "Memphis Tigers",
+        "price": -115,
+        "point": -10.5
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-30T23:14:31Z",
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": -110,
+        "point": 55.5
+       },
+       {
+        "name": "Under",
+        "price": -110,
+        "point": 55.5
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "bovada",
+    "title": "Bovada",
+    "last_update": "2026-12-30T23:14:31Z",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-30T23:14:31Z",
+      "outcomes": [
+       {
+        "name": "Louisiana Tech Bulldogs",
+        "price": 320
+       },
+       {
+        "name": "Memphis Tigers",
+        "price": -420
+       }
+      ]
+     },
+     {
+      "key": "spreads",
+      "last_update": "2026-12-30T23:14:31Z",
+      "outcomes": [
+       {
+        "name": "Louisiana Tech Bulldogs",
+        "price": -115,
+        "point": 10.5
+       },
+       {
+        "name": "Memphis Tigers",
+        "price": -105,
+        "point": -10.5
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-30T23:14:31Z",
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": -112,
+        "point": 55.5
+       },
+       {
+        "name": "Under",
+        "price": -108,
+        "point": 55.5
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "draftkings",
+    "title": "DraftKings",
+    "last_update": "2026-12-30T23:13:49Z",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-30T23:13:49Z",
+      "outcomes": [
+       {
+        "name": "Louisiana Tech Bulldogs",
+        "price": 320
+       },
+       {
+        "name": "Memphis Tigers",
+        "price": -410
+       }
+      ]
+     },
+     {
+      "key": "spreads",
+      "last_update": "2026-12-30T23:13:49Z",
+      "outcomes": [
+       {
+        "name": "Louisiana Tech Bulldogs",
+        "price": -108,
+        "point": 10.5
+       },
+       {
+        "name": "Memphis Tigers",
+        "price": -112,
+        "point": -10.5
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-30T23:13:49Z",
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": -112,
+        "point": 55.5
+       },
+       {
+        "name": "Under",
+        "price": -108,
+        "point": 55.5
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "betrivers",
+    "title": "BetRivers",
+    "last_update": "2026-12-30T23:14:47Z",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-30T23:14:47Z",
+      "outcomes": [
+       {
+        "name": "Louisiana Tech Bulldogs",
+        "price": 290
+       },
+       {
+        "name": "Memphis Tigers",
+        "price": -385
+       }
+      ]
+     },
+     {
+      "key": "spreads",
+      "last_update": "2026-12-30T23:14:47Z",
+      "outcomes": [
+       {
+        "name": "Louisiana Tech Bulldogs",
+        "price": -115,
+        "point": 10.5
+       },
+       {
+        "name": "Memphis Tigers",
+        "price": -108,
+        "point": -10.5
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-30T23:14:47Z",
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": -114,
+        "point": 55.5
+       },
+       {
+        "name": "Under",
+        "price": -109,
+        "point": 55.5
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "betmgm",
+    "title": "BetMGM",
+    "last_update": "2026-12-30T23:14:27Z",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-30T23:14:27Z",
+      "outcomes": [
+       {
+        "name": "Louisiana Tech Bulldogs",
+        "price": 333
+       },
+       {
+        "name": "Memphis Tigers",
+        "price": -425
+       }
+      ]
+     },
+     {
+      "key": "spreads",
+      "last_update": "2026-12-30T23:14:27Z",
+      "outcomes": [
+       {
+        "name": "Louisiana Tech Bulldogs",
+        "price": -110,
+        "point": 11.0
+       },
+       {
+        "name": "Memphis Tigers",
+        "price": -108,
+        "point": -11.0
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-30T23:14:27Z",
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": -112,
+        "point": 55.5
+       },
+       {
+        "name": "Under",
+        "price": -105,
+        "point": 55.5
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "93abbd32f55bb5a1000a9fb5cb0081dd",
+  "sport_key": "americanfootball_ncaaf",
+  "sport_title": "NCAAF",
+  "commence_time": "2027-01-02T21:30:00Z",
+  "home_team": "North Dakota State Bison",
+  "away_team": "Ohio Bobcats",
+  "bookmakers": [
+   {
+    "key": "fanduel",
+    "title": "FanDuel",
+    "last_update": "2026-12-30T23:14:45Z",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-30T23:14:45Z",
+      "outcomes": [
+       {
+        "name": "North Dakota State Bison",
+        "price": -375
+       },
+       {
+        "name": "Ohio Bobcats",
+        "price": 290
+       }
+      ]
+     },
+     {
+      "key": "spreads",
+      "last_update": "2026-12-30T23:14:45Z",
+      "outcomes": [
+       {
+        "name": "North Dakota State Bison",
+        "price": 100,
+        "point": -10.5
+       },
+       {
+        "name": "Ohio Bobcats",
+        "price": -120,
+        "point": 10.5
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-30T23:14:45Z",
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": -110,
+        "point": 44.5
+       },
+       {
+        "name": "Under",
+        "price": -110,
+        "point": 44.5
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "betonlineag",
+    "title": "BetOnline.ag",
+    "last_update": "2026-12-30T23:14:45Z",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-30T23:14:45Z",
+      "outcomes": [
+       {
+        "name": "North Dakota State Bison",
+        "price": -400
+       },
+       {
+        "name": "Ohio Bobcats",
+        "price": 316
+       }
+      ]
+     },
+     {
+      "key": "spreads",
+      "last_update": "2026-12-30T23:14:45Z",
+      "outcomes": [
+       {
+        "name": "North Dakota State Bison",
+        "price": -110,
+        "point": -10.0
+       },
+       {
+        "name": "Ohio Bobcats",
+        "price": -110,
+        "point": 10.0
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-30T23:14:45Z",
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": -105,
+        "point": 44.0
+       },
+       {
+        "name": "Under",
+        "price": -115,
+        "point": 44.0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "lowvig",
+    "title": "LowVig.ag",
+    "last_update": "2026-12-30T23:14:18Z",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-30T23:14:18Z",
+      "outcomes": [
+       {
+        "name": "North Dakota State Bison",
+        "price": -400
+       },
+       {
+        "name": "Ohio Bobcats",
+        "price": 316
+       }
+      ]
+     },
+     {
+      "key": "spreads",
+      "last_update": "2026-12-30T23:14:18Z",
+      "outcomes": [
+       {
+        "name": "North Dakota State Bison",
+        "price": -106,
+        "point": -10.0
+       },
+       {
+        "name": "Ohio Bobcats",
+        "price": -106,
+        "point": 10.0
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-30T23:14:18Z",
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": -103,
+        "point": 44.0
+       },
+       {
+        "name": "Under",
+        "price": -114,
+        "point": 44.0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "betus",
+    "title": "BetUS",
+    "last_update": "2026-12-30T23:14:31Z",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-30T23:14:31Z",
+      "outcomes": [
+       {
+        "name": "North Dakota State Bison",
+        "price": -380
+       },
+       {
+        "name": "Ohio Bobcats",
+        "price": 305
+       }
+      ]
+     },
+     {
+      "key": "spreads",
+      "last_update": "2026-12-30T23:14:31Z",
+      "outcomes": [
+       {
+        "name": "North Dakota State Bison",
+        "price": -110,
+        "point": -10.0
+       },
+       {
+        "name": "Ohio Bobcats",
+        "price": -110,
+        "point": 10.0
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-30T23:14:31Z",
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": -105,
+        "point": 44.0
+       },
+       {
+        "name": "Under",
+        "price": -115,
+        "point": 44.0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "bovada",
+    "title": "Bovada",
+    "last_update": "2026-12-30T23:14:31Z",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-30T23:14:31Z",
+      "outcomes": [
+       {
+        "name": "North Dakota State Bison",
+        "price": -410
+       },
+       {
+        "name": "Ohio Bobcats",
+        "price": 315
+       }
+      ]
+     },
+     {
+      "key": "spreads",
+      "last_update": "2026-12-30T23:14:31Z",
+      "outcomes": [
+       {
+        "name": "North Dakota State Bison",
+        "price": -108,
+        "point": -10.0
+       },
+       {
+        "name": "Ohio Bobcats",
+        "price": -112,
+        "point": 10.0
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-30T23:14:31Z",
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": -110,
+        "point": 44.5
+       },
+       {
+        "name": "Under",
+        "price": -110,
+        "point": 44.5
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "draftkings",
+    "title": "DraftKings",
+    "last_update": "2026-12-30T23:13:49Z",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-30T23:13:49Z",
+      "outcomes": [
+       {
+        "name": "North Dakota State Bison",
+        "price": -395
+       },
+       {
+        "name": "Ohio Bobcats",
+        "price": 310
+       }
+      ]
+     },
+     {
+      "key": "spreads",
+      "last_update": "2026-12-30T23:13:49Z",
+      "outcomes": [
+       {
+        "name": "North Dakota State Bison",
+        "price": -108,
+        "point": -10.0
+       },
+       {
+        "name": "Ohio Bobcats",
+        "price": -112,
+        "point": 10.0
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-30T23:13:49Z",
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": -110,
+        "point": 44.5
+       },
+       {
+        "name": "Under",
+        "price": -110,
+        "point": 44.5
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "betrivers",
+    "title": "BetRivers",
+    "last_update": "2026-12-30T23:14:47Z",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-30T23:14:47Z",
+      "outcomes": [
+       {
+        "name": "North Dakota State Bison",
+        "price": -420
+       },
+       {
+        "name": "Ohio Bobcats",
+        "price": 310
+       }
+      ]
+     },
+     {
+      "key": "spreads",
+      "last_update": "2026-12-30T23:14:47Z",
+      "outcomes": [
+       {
+        "name": "North Dakota State Bison",
+        "price": -113,
+        "point": -10.0
+       },
+       {
+        "name": "Ohio Bobcats",
+        "price": -110,
+        "point": 10.0
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-30T23:14:47Z",
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": -108,
+        "point": 44.5
+       },
+       {
+        "name": "Under",
+        "price": -115,
+        "point": 44.5
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "betmgm",
+    "title": "BetMGM",
+    "last_update": "2026-12-30T23:14:27Z",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-30T23:14:27Z",
+      "outcomes": [
+       {
+        "name": "North Dakota State Bison",
+        "price": -375
+       },
+       {
+        "name": "Ohio Bobcats",
+        "price": 300
+       }
+      ]
+     },
+     {
+      "key": "spreads",
+      "last_update": "2026-12-30T23:14:27Z",
+      "outcomes": [
+       {
+        "name": "North Dakota State Bison",
+        "price": -112,
+        "point": -9.5
+       },
+       {
+        "name": "Ohio Bobcats",
+        "price": -105,
+        "point": 9.5
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-30T23:14:27Z",
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": -108,
+        "point": 44.5
+       },
+       {
+        "name": "Under",
+        "price": -110,
+        "point": 44.5
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "6e7f804bac7b9e6f87abf27f6a6c065f",
+  "sport_key": "americanfootball_ncaaf",
+  "sport_title": "NCAAF",
+  "commence_time": "2027-01-03T00:30:00Z",
+  "home_team": "LSU Tigers",
+  "away_team": "Iowa State Cyclones",
+  "bookmakers": [
+   {
+    "key": "fanduel",
+    "title": "FanDuel",
+    "last_update": "2026-12-30T23:14:45Z",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-30T23:14:45Z",
+      "outcomes": [
+       {
+        "name": "Iowa State Cyclones",
+        "price": 198
+       },
+       {
+        "name": "LSU Tigers",
+        "price": -245
+       }
+      ]
+     },
+     {
+      "key": "spreads",
+      "last_update": "2026-12-30T23:14:45Z",
+      "outcomes": [
+       {
+        "name": "Iowa State Cyclones",
+        "price": -106,
+        "point": 6.5
+       },
+       {
+        "name": "LSU Tigers",
+        "price": -114,
+        "point": -6.5
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-30T23:14:45Z",
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": -114,
+        "point": 52.5
+       },
+       {
+        "name": "Under",
+        "price": -106,
+        "point": 52.5
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "betonlineag",
+    "title": "BetOnline.ag",
+    "last_update": "2026-12-30T23:14:45Z",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-30T23:14:45Z",
+      "outcomes": [
+       {
+        "name": "Iowa State Cyclones",
+        "price": 230
+       },
+       {
+        "name": "LSU Tigers",
+        "price": -280
+       }
+      ]
+     },
+     {
+      "key": "spreads",
+      "last_update": "2026-12-30T23:14:45Z",
+      "outcomes": [
+       {
+        "name": "Iowa State Cyclones",
+        "price": -110,
+        "point": 7.0
+       },
+       {
+        "name": "LSU Tigers",
+        "price": -110,
+        "point": -7.0
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-30T23:14:45Z",
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": -110,
+        "point": 52.0
+       },
+       {
+        "name": "Under",
+        "price": -110,
+        "point": 52.0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "lowvig",
+    "title": "LowVig.ag",
+    "last_update": "2026-12-30T23:14:18Z",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-30T23:14:18Z",
+      "outcomes": [
+       {
+        "name": "Iowa State Cyclones",
+        "price": 226
+       },
+       {
+        "name": "LSU Tigers",
+        "price": -275
+       }
+      ]
+     },
+     {
+      "key": "spreads",
+      "last_update": "2026-12-30T23:14:18Z",
+      "outcomes": [
+       {
+        "name": "Iowa State Cyclones",
+        "price": -106,
+        "point": 7.0
+       },
+       {
+        "name": "LSU Tigers",
+        "price": -106,
+        "point": -7.0
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-30T23:14:18Z",
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": -108,
+        "point": 52.0
+       },
+       {
+        "name": "Under",
+        "price": -108,
+        "point": 52.0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "betus",
+    "title": "BetUS",
+    "last_update": "2026-12-30T23:14:31Z",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-30T23:14:31Z",
+      "outcomes": [
+       {
+        "name": "Iowa State Cyclones",
+        "price": 235
+       },
+       {
+        "name": "LSU Tigers",
+        "price": -280
+       }
+      ]
+     },
+     {
+      "key": "spreads",
+      "last_update": "2026-12-30T23:14:31Z",
+      "outcomes": [
+       {
+        "name": "Iowa State Cyclones",
+        "price": -110,
+        "point": 7.0
+       },
+       {
+        "name": "LSU Tigers",
+        "price": -110,
+        "point": -7.0
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-30T23:14:31Z",
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": -110,
+        "point": 52.5
+       },
+       {
+        "name": "Under",
+        "price": -110,
+        "point": 52.5
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "bovada",
+    "title": "Bovada",
+    "last_update": "2026-12-30T23:14:31Z",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-30T23:14:31Z",
+      "outcomes": [
+       {
+        "name": "Iowa State Cyclones",
+        "price": 215
+       },
+       {
+        "name": "LSU Tigers",
+        "price": -260
+       }
+      ]
+     },
+     {
+      "key": "spreads",
+      "last_update": "2026-12-30T23:14:31Z",
+      "outcomes": [
+       {
+        "name": "Iowa State Cyclones",
+        "price": -115,
+        "point": 7.0
+       },
+       {
+        "name": "LSU Tigers",
+        "price": -105,
+        "point": -7.0
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-30T23:14:31Z",
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": -108,
+        "point": 52.5
+       },
+       {
+        "name": "Under",
+        "price": -112,
+        "point": 52.5
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "draftkings",
+    "title": "DraftKings",
+    "last_update": "2026-12-30T23:13:49Z",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-30T23:13:49Z",
+      "outcomes": [
+       {
+        "name": "Iowa State Cyclones",
+        "price": 225
+       },
+       {
+        "name": "LSU Tigers",
+        "price": -278
+       }
+      ]
+     },
+     {
+      "key": "spreads",
+      "last_update": "2026-12-30T23:13:49Z",
+      "outcomes": [
+       {
+        "name": "Iowa State Cyclones",
+        "price": -115,
+        "point": 7.0
+       },
+       {
+        "name": "LSU Tigers",
+        "price": -105,
+        "point": -7.0
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-30T23:13:49Z",
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": -112,
+        "point": 52.5
+       },
+       {
+        "name": "Under",
+        "price": -108,
+        "point": 52.5
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "betrivers",
+    "title": "BetRivers",
+    "last_update": "2026-12-30T23:14:47Z",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-30T23:14:47Z",
+      "outcomes": [
+       {
+        "name": "Iowa State Cyclones",
+        "price": 205
+       },
+       {
+        "name": "LSU Tigers",
+        "price": -265
+       }
+      ]
+     },
+     {
+      "key": "spreads",
+      "last_update": "2026-12-30T23:14:47Z",
+      "outcomes": [
+       {
+        "name": "Iowa State Cyclones",
+        "price": 100,
+        "point": 6.5
+       },
+       {
+        "name": "LSU Tigers",
+        "price": -122,
+        "point": -6.5
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-30T23:14:47Z",
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": -109,
+        "point": 52.5
+       },
+       {
+        "name": "Under",
+        "price": -114,
+        "point": 52.5
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "betmgm",
+    "title": "BetMGM",
+    "last_update": "2026-12-30T23:14:27Z",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-30T23:14:27Z",
+      "outcomes": [
+       {
+        "name": "Iowa State Cyclones",
+        "price": 220
+       },
+       {
+        "name": "LSU Tigers",
+        "price": -275
+       }
+      ]
+     },
+     {
+      "key": "spreads",
+      "last_update": "2026-12-30T23:14:27Z",
+      "outcomes": [
+       {
+        "name": "Iowa State Cyclones",
+        "price": -112,
+        "point": 7.0
+       },
+       {
+        "name": "LSU Tigers",
+        "price": -105,
+        "point": -7.0
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-30T23:14:27Z",
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": -108,
+        "point": 52.5
+       },
+       {
+        "name": "Under",
+        "price": -110,
+        "point": 52.5
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "7ceb6c8ea561e231bbe6ea39b5259f7d",
+  "sport_key": "americanfootball_ncaaf",
+  "sport_title": "NCAAF",
+  "commence_time": "2027-01-15T00:30:00Z",
+  "home_team": "Texas Longhorns",
+  "away_team": "BYU Cougars",
+  "bookmakers": [
+   {
+    "key": "draftkings",
+    "title": "DraftKings",
+    "last_update": "2026-12-30T23:13:49Z",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-30T23:13:49Z",
+      "outcomes": [
+       {
+        "name": "BYU Cougars",
+        "price": 200
+       },
+       {
+        "name": "Texas Longhorns",
+        "price": -245
+       }
+      ]
+     },
+     {
+      "key": "spreads",
+      "last_update": "2026-12-30T23:13:49Z",
+      "outcomes": [
+       {
+        "name": "BYU Cougars",
+        "price": -110,
+        "point": 6.5
+       },
+       {
+        "name": "Texas Longhorns",
+        "price": -110,
+        "point": -6.5
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-30T23:13:49Z",
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": -110,
+        "point": 44.5
+       },
+       {
+        "name": "Under",
+        "price": -110,
+        "point": 44.5
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "fanduel",
+    "title": "FanDuel",
+    "last_update": "2026-12-30T23:14:45Z",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-30T23:14:45Z",
+      "outcomes": [
+       {
+        "name": "BYU Cougars",
+        "price": 210
+       },
+       {
+        "name": "Texas Longhorns",
+        "price": -260
+       }
+      ]
+     },
+     {
+      "key": "spreads",
+      "last_update": "2026-12-30T23:14:45Z",
+      "outcomes": [
+       {
+        "name": "BYU Cougars",
+        "price": -110,
+        "point": 6.5
+       },
+       {
+        "name": "Texas Longhorns",
+        "price": -110,
+        "point": -6.5
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-30T23:14:45Z",
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": -110,
+        "point": 44.5
+       },
+       {
+        "name": "Under",
+        "price": -110,
+        "point": 44.5
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "0a6f35ed622c81bbdbe44f5cb7e40082",
+  "sport_key": "americanfootball_ncaaf",
+  "sport_title": "NCAAF",
+  "commence_time": "2027-01-15T00:30:00Z",
+  "home_team": "Wake Forest Demon Deacons",
+  "away_team": "BYU Cougars",
+  "bookmakers": [
+   {
+    "key": "draftkings",
+    "title": "DraftKings",
+    "last_update": "2026-12-30T23:13:49Z",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-30T23:13:49Z",
+      "outcomes": [
+       {
+        "name": "BYU Cougars",
+        "price": 130
+       },
+       {
+        "name": "Wake Forest Demon Deacons",
+        "price": -155
+       }
+      ]
+     },
+     {
+      "key": "spreads",
+      "last_update": "2026-12-30T23:13:49Z",
+      "outcomes": [
+       {
+        "name": "BYU Cougars",
+        "price": -105,
+        "point": 3.0
+       },
+       {
+        "name": "Wake Forest Demon Deacons",
+        "price": -115,
+        "point": -3.0
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-30T23:13:49Z",
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": -110,
+        "point": 53.5
+       },
+       {
+        "name": "Under",
+        "price": -110,
+        "point": 53.5
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "fanduel",
+    "title": "FanDuel",
+    "last_update": "2026-12-30T23:14:45Z",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-30T23:14:45Z",
+      "outcomes": [
+       {
+        "name": "BYU Cougars",
+        "price": 134
+       },
+       {
+        "name": "Wake Forest Demon Deacons",
+        "price": -162
+       }
+      ]
+     },
+     {
+      "key": "spreads",
+      "last_update": "2026-12-30T23:14:45Z",
+      "outcomes": [
+       {
+        "name": "BYU Cougars",
+        "price": -116,
+        "point": 3.5
+       },
+       {
+        "name": "Wake Forest Demon Deacons",
+        "price": -104,
+        "point": -3.5
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-30T23:14:45Z",
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": -110,
+        "point": 52.5
+       },
+       {
+        "name": "Under",
+        "price": -110,
+        "point": 52.5
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "962916610bbe937795f6f29a51d87d11",
+  "sport_key": "americanfootball_ncaaf",
+  "sport_title": "NCAAF",
+  "commence_time": "2027-01-15T00:30:00Z",
+  "home_team": "Georgia Bulldogs",
+  "away_team": "Texas Longhorns",
+  "bookmakers": [
+   {
+    "key": "draftkings",
+    "title": "DraftKings",
+    "last_update": "2026-12-30T23:13:49Z",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-30T23:13:49Z",
+      "outcomes": [
+       {
+        "name": "Georgia Bulldogs",
+        "price": -395
+       },
+       {
+        "name": "Texas Longhorns",
+        "price": 310
+       }
+      ]
+     },
+     {
+      "key": "spreads",
+      "last_update": "2026-12-30T23:13:49Z",
+      "outcomes": [
+       {
+        "name": "Georgia Bulldogs",
+        "price": -115,
+        "point": -10.0
+       },
+       {
+        "name": "Texas Longhorns",
+        "price": -105,
+        "point": 10.0
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-30T23:13:49Z",
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": -105,
+        "point": 45.5
+       },
+       {
+        "name": "Under",
+        "price": -115,
+        "point": 45.5
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "fanduel",
+    "title": "FanDuel",
+    "last_update": "2026-12-30T23:14:45Z",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-30T23:14:45Z",
+      "outcomes": [
+       {
+        "name": "Georgia Bulldogs",
+        "price": -385
+       },
+       {
+        "name": "Texas Longhorns",
+        "price": 300
+       }
+      ]
+     },
+     {
+      "key": "spreads",
+      "last_update": "2026-12-30T23:14:45Z",
+      "outcomes": [
+       {
+        "name": "Georgia Bulldogs",
+        "price": -108,
+        "point": -9.5
+       },
+       {
+        "name": "Texas Longhorns",
+        "price": -112,
+        "point": 9.5
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-30T23:14:45Z",
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": -116,
+        "point": 44.5
+       },
+       {
+        "name": "Under",
+        "price": -104,
+        "point": 44.5
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "e3fbd4373e1cad4764c4b085cf0edcd4",
+  "sport_key": "americanfootball_ncaaf",
+  "sport_title": "NCAAF",
+  "commence_time": "2027-01-15T00:30:00Z",
+  "home_team": "Georgia Bulldogs",
+  "away_team": "Wake Forest Demon Deacons",
+  "bookmakers": [
+   {
+    "key": "draftkings",
+    "title": "DraftKings",
+    "last_update": "2026-12-30T23:13:49Z",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-30T23:13:49Z",
+      "outcomes": [
+       {
+        "name": "Georgia Bulldogs",
+        "price": -440
+       },
+       {
+        "name": "Wake Forest Demon Deacons",
+        "price": 340
+       }
+      ]
+     },
+     {
+      "key": "spreads",
+      "last_update": "2026-12-30T23:13:49Z",
+      "outcomes": [
+       {
+        "name": "Georgia Bulldogs",
+        "price": -115,
+        "point": -12.5
+       },
+       {
+        "name": "Wake Forest Demon Deacons",
+        "price": -105,
+        "point": 12.5
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-30T23:13:49Z",
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": -110,
+        "point": 55.5
+       },
+       {
+        "name": "Under",
+        "price": -110,
+        "point": 55.5
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "fanduel",
+    "title": "FanDuel",
+    "last_update": "2026-12-30T23:14:45Z",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-30T23:14:45Z",
+      "outcomes": [
+       {
+        "name": "Georgia Bulldogs",
+        "price": -450
+       },
+       {
+        "name": "Wake Forest Demon Deacons",
+        "price": 340
+       }
+      ]
+     },
+     {
+      "key": "spreads",
+      "last_update": "2026-12-30T23:14:45Z",
+      "outcomes": [
+       {
+        "name": "Georgia Bulldogs",
+        "price": -110,
+        "point": -11.5
+       },
+       {
+        "name": "Wake Forest Demon Deacons",
+        "price": -110,
+        "point": 11.5
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-30T23:14:45Z",
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": -110,
+        "point": 54.5
+       },
+       {
+        "name": "Under",
+        "price": -110,
+        "point": 54.5
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "f91ac5fb290d73ae6de4db4e66d2a3ce",
+  "sport_key": "americanfootball_ncaaf",
+  "sport_title": "NCAAF",
+  "commence_time": "2027-01-16T00:30:00Z",
+  "home_team": "Miami Hurricanes",
+  "away_team": "Iowa Hawkeyes",
+  "bookmakers": [
+   {
+    "key": "draftkings",
+    "title": "DraftKings",
+    "last_update": "2026-12-30T23:13:49Z",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-30T23:13:49Z",
+      "outcomes": [
+       {
+        "name": "Iowa Hawkeyes",
+        "price": 140
+       },
+       {
+        "name": "Miami Hurricanes",
+        "price": -166
+       }
+      ]
+     },
+     {
+      "key": "spreads",
+      "last_update": "2026-12-30T23:13:49Z",
+      "outcomes": [
+       {
+        "name": "Iowa Hawkeyes",
+        "price": -110,
+        "point": 3.5
+       },
+       {
+        "name": "Miami Hurricanes",
+        "price": -110,
+        "point": -3.5
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-30T23:13:49Z",
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": -110,
+        "point": 49.5
+       },
+       {
+        "name": "Under",
+        "price": -110,
+        "point": 49.5
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "fanduel",
+    "title": "FanDuel",
+    "last_update": "2026-12-30T23:14:45Z",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-30T23:14:45Z",
+      "outcomes": [
+       {
+        "name": "Iowa Hawkeyes",
+        "price": 130
+       },
+       {
+        "name": "Miami Hurricanes",
+        "price": -156
+       }
+      ]
+     },
+     {
+      "key": "spreads",
+      "last_update": "2026-12-30T23:14:45Z",
+      "outcomes": [
+       {
+        "name": "Iowa Hawkeyes",
+        "price": -120,
+        "point": 3.5
+       },
+       {
+        "name": "Miami Hurricanes",
+        "price": 100,
+        "point": -3.5
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-30T23:14:45Z",
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": -106,
+        "point": 50.5
+       },
+       {
+        "name": "Under",
+        "price": -114,
+        "point": 50.5
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "2491806f3e9381c078782e5b73d34c28",
+  "sport_key": "americanfootball_ncaaf",
+  "sport_title": "NCAAF",
+  "commence_time": "2027-01-16T00:30:00Z",
+  "home_team": "Utah Utes",
+  "away_team": "Iowa Hawkeyes",
+  "bookmakers": [
+   {
+    "key": "draftkings",
+    "title": "DraftKings",
+    "last_update": "2026-12-30T23:13:49Z",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-30T23:13:49Z",
+      "outcomes": [
+       {
+        "name": "Iowa Hawkeyes",
+        "price": 105
+       },
+       {
+        "name": "Utah Utes",
+        "price": -125
+       }
+      ]
+     },
+     {
+      "key": "spreads",
+      "last_update": "2026-12-30T23:13:49Z",
+      "outcomes": [
+       {
+        "name": "Iowa Hawkeyes",
+        "price": -105,
+        "point": 1.5
+       },
+       {
+        "name": "Utah Utes",
+        "price": -115,
+        "point": -1.5
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-30T23:13:49Z",
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": -110,
+        "point": 48.5
+       },
+       {
+        "name": "Under",
+        "price": -110,
+        "point": 48.5
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "fanduel",
+    "title": "FanDuel",
+    "last_update": "2026-12-30T23:14:45Z",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-30T23:14:45Z",
+      "outcomes": [
+       {
+        "name": "Iowa Hawkeyes",
+        "price": -105
+       },
+       {
+        "name": "Utah Utes",
+        "price": -114
+       }
+      ]
+     },
+     {
+      "key": "spreads",
+      "last_update": "2026-12-30T23:14:45Z",
+      "outcomes": [
+       {
+        "name": "Iowa Hawkeyes",
+        "price": -112,
+        "point": 1.5
+       },
+       {
+        "name": "Utah Utes",
+        "price": -108,
+        "point": -1.5
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-30T23:14:45Z",
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": -110,
+        "point": 48.5
+       },
+       {
+        "name": "Under",
+        "price": -110,
+        "point": 48.5
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "350ae1d590df02749e999ccbbfc20b74",
+  "sport_key": "americanfootball_ncaaf",
+  "sport_title": "NCAAF",
+  "commence_time": "2027-01-16T00:30:00Z",
+  "home_team": "Notre Dame Fighting Irish",
+  "away_team": "Miami Hurricanes",
+  "bookmakers": [
+   {
+    "key": "draftkings",
+    "title": "DraftKings",
+    "last_update": "2026-12-30T23:13:49Z",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-30T23:13:49Z",
+      "outcomes": [
+       {
+        "name": "Miami Hurricanes",
+        "price": 160
+       },
+       {
+        "name": "Notre Dame Fighting Irish",
+        "price": -192
+       }
+      ]
+     },
+     {
+      "key": "spreads",
+      "last_update": "2026-12-30T23:13:49Z",
+      "outcomes": [
+       {
+        "name": "Miami Hurricanes",
+        "price": -110,
+        "point": 4.5
+       },
+       {
+        "name": "Notre Dame Fighting Irish",
+        "price": -110,
+        "point": -4.5
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-30T23:13:49Z",
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": -110,
+        "point": 55.5
+       },
+       {
+        "name": "Under",
+        "price": -110,
+        "point": 55.5
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "fanduel",
+    "title": "FanDuel",
+    "last_update": "2026-12-30T23:14:45Z",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-30T23:14:45Z",
+      "outcomes": [
+       {
+        "name": "Miami Hurricanes",
+        "price": 140
+       },
+       {
+        "name": "Notre Dame Fighting Irish",
+        "price": -170
+       }
+      ]
+     },
+     {
+      "key": "spreads",
+      "last_update": "2026-12-30T23:14:45Z",
+      "outcomes": [
+       {
+        "name": "Miami Hurricanes",
+        "price": -106,
+        "point": 3.5
+       },
+       {
+        "name": "Notre Dame Fighting Irish",
+        "price": -114,
+        "point": -3.5
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-30T23:14:45Z",
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": -110,
+        "point": 56.5
+       },
+       {
+        "name": "Under",
+        "price": -110,
+        "point": 56.5
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a9323f3671761db3d8268f78f341cfd1",
+  "sport_key": "americanfootball_ncaaf",
+  "sport_title": "NCAAF",
+  "commence_time": "2027-01-16T00:30:00Z",
+  "home_team": "Utah Utes",
+  "away_team": "Notre Dame Fighting Irish",
+  "bookmakers": [
+   {
+    "key": "draftkings",
+    "title": "DraftKings",
+    "last_update": "2026-12-30T23:13:49Z",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-30T23:13:49Z",
+      "outcomes": [
+       {
+        "name": "Notre Dame Fighting Irish",
+        "price": -258
+       },
+       {
+        "name": "Utah Utes",
+        "price": 210
+       }
+      ]
+     },
+     {
+      "key": "spreads",
+      "last_update": "2026-12-30T23:13:49Z",
+      "outcomes": [
+       {
+        "name": "Notre Dame Fighting Irish",
+        "price": -110,
+        "point": -7.0
+       },
+       {
+        "name": "Utah Utes",
+        "price": -110,
+        "point": 7.0
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-30T23:13:49Z",
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": -110,
+        "point": 56.5
+       },
+       {
+        "name": "Under",
+        "price": -110,
+        "point": 56.5
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "fanduel",
+    "title": "FanDuel",
+    "last_update": "2026-12-30T23:14:45Z",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-30T23:14:45Z",
+      "outcomes": [
+       {
+        "name": "Notre Dame Fighting Irish",
+        "price": -260
+       },
+       {
+        "name": "Utah Utes",
+        "price": 215
+       }
+      ]
+     },
+     {
+      "key": "spreads",
+      "last_update": "2026-12-30T23:14:45Z",
+      "outcomes": [
+       {
+        "name": "Notre Dame Fighting Irish",
+        "price": 102,
+        "point": -7.5
+       },
+       {
+        "name": "Utah Utes",
+        "price": -122,
+        "point": 7.5
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-30T23:14:45Z",
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": -110,
+        "point": 56.5
+       },
+       {
+        "name": "Under",
+        "price": -110,
+        "point": 56.5
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+]
