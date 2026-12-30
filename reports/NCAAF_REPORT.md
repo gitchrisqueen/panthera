@@ -1,6 +1,6 @@
 # NCAAF strategies
 
-_Generated 2026-12-29T17:38:35Z by `panthera-mvp ncaaf report` from `data/ncaaf/tickets/`. Do not edit._
+_Generated 2026-12-30T13:18:12Z by `panthera-mvp ncaaf report` from `data/ncaaf/tickets/`. Do not edit._
 
 Paper trades only: flat stakes, no real money. Intake record and the author's answers: `docs/strategy-intake/`.
 
@@ -38,13 +38,13 @@ Paper trades only: flat stakes, no real money. Intake record and the author's an
 
 Every qualifying leg as a $100 straight bet at its best-available price (break-even 52.4% at -110). Descriptive: the strategy's bet is still the ticket.
 
-- Singles: 170 (79-88-1 W-L-P, 2 pending)
-- Staked $16,800, profit $-1,622.44, ROI -9.7%
+- Singles: 170 (79-90-1 W-L-P, 0 pending)
+- Staked $17,000, profit $-1,822.44, ROI -10.7%
 
 | Date | Pick | Matchup | Price | Signals | Result | P/L |
 |---|---|---|---|---|---|---|
-| 2026-12-29 | Over 60.5 | Houston Cougars @ Oregon Ducks | -108 | S2 | pending |  |
-| 2026-12-29 | South Carolina Gamecocks -13.5 | East Carolina Pirates @ South Carolina Gamecocks | -120 | S1 | pending |  |
+| 2026-12-29 | Over 60.5 | Houston Cougars @ Oregon Ducks | -108 | S2 | loss | $-100.00 |
+| 2026-12-29 | South Carolina Gamecocks -13.5 | East Carolina Pirates @ South Carolina Gamecocks | -120 | S1 | loss | $-100.00 |
 | 2026-12-28 | Arizona Wildcats -10.5 | Duke Blue Devils @ Arizona Wildcats | -110 | S1 | loss | $-100.00 |
 | 2026-12-26 | UCF Knights -3.5 | Minnesota Golden Gophers @ UCF Knights | -110 | S1 | win | $+90.91 |
 | 2026-12-26 | Marshall Thundering Herd -4 | Marshall Thundering Herd @ Central Michigan Chippewas | -110 | S1 | win | $+90.91 |
@@ -80,8 +80,8 @@ Every leg the engine found qualifying, on the ticket or not, graded at its best-
 
 | Signal | Legs | W-L-P | Win % | vs 52.4% |
 |---|---|---|---|---|
-| S1 | 68 | 34-33-0 | 50.7% | +3.1 pts |
-| S2 | 28 | 12-15-0 | 44.4% | -3.2 pts |
+| S1 | 68 | 34-34-0 | 50.0% | +2.4 pts |
+| S2 | 28 | 12-16-0 | 42.9% | -4.8 pts |
 | S3 | 4 | 2-2-0 | 50.0% | +2.4 pts |
 | S4 | 10 | 8-2-0 | 80.0% | +32.4 pts |
 | S5 | 6 | 3-3-0 | 50.0% | +2.4 pts |
@@ -182,12 +182,12 @@ no_ticket: 23, ticket: 12, skip: 7
 
 Every qualifying leg as a $100 straight bet at its best-available price (break-even 52.4% at -110). Includes legs the daily cap or the price floor kept off the placed bets above.
 
-- Singles: 115 (55-55-4 W-L-P, 1 pending)
-- Staked $11,400, profit $-484.20, ROI -4.2%
+- Singles: 115 (56-55-4 W-L-P, 0 pending)
+- Staked $11,500, profit $-399.45, ROI -3.5%
 
 | Date | Pick | Matchup | Price | Signals | Result | P/L |
 |---|---|---|---|---|---|---|
-| 2026-12-29 | Oklahoma State Cowboys +3.5 | Oklahoma State Cowboys @ Clemson Tigers | -118 | S6 | pending |  |
+| 2026-12-29 | Oklahoma State Cowboys +3.5 | Oklahoma State Cowboys @ Clemson Tigers | -118 | S6 | win | $+84.75 |
 | 2026-12-28 | Virginia Tech Hokies +6.5 | Army Black Knights @ Virginia Tech Hokies | -110 | S6 | loss | $-100.00 |
 | 2026-12-26 | Illinois Fighting Illini +7.5 | Illinois Fighting Illini @ North Carolina Tar Heels | -106 | S6 | win | $+94.34 |
 | 2026-12-24 | Wyoming Cowboys -1 | Wyoming Cowboys @ Tulane Green Wave | -103 | S6 | win | $+97.09 |
@@ -225,7 +225,7 @@ Every leg the engine found qualifying, on the ticket or not, graded at its best-
 | Signal | Legs | W-L-P | Win % | vs 52.4% |
 |---|---|---|---|---|
 | S5 | 4 | 2-1-1 | 66.7% | +19.0 pts |
-| S6 | 111 | 53-54-3 | 49.5% | +1.9 pts |
+| S6 | 111 | 54-54-3 | 50.0% | +2.4 pts |
 
 ### Decisions
 
