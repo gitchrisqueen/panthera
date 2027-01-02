@@ -1,6 +1,6 @@
 # NCAAF strategies
 
-_Generated 2027-01-01T15:38:29Z by `panthera-mvp ncaaf report` from `data/ncaaf/tickets/`. Do not edit._
+_Generated 2027-01-02T13:17:36Z by `panthera-mvp ncaaf report` from `data/ncaaf/tickets/`. Do not edit._
 
 Paper trades only: flat stakes, no real money. Intake record and the author's answers: `docs/strategy-intake/`.
 
@@ -121,12 +121,12 @@ no_ticket: 24, ticket: 13, skip: 8
 
 **In lineage:**
 
-- Bets: 58 (25-29-2 W-L-P, 2 pending)
-- Staked $5,600, profit $-597.69, ROI -10.7%
+- Bets: 58 (25-30-2 W-L-P, 1 pending)
+- Staked $5,700, profit $-697.69, ROI -12.2%
 
 | Date | Legs | Price | Status | Profit |
 |---|---|---|---|---|
-| 2027-01-01 | Iowa Hawkeyes +10.5 (pending) | -102 | pending |  |
+| 2027-01-01 | Iowa Hawkeyes +10.5 (loss) | -102 | loss | $-100.00 |
 | 2027-01-01 | Wake Forest Demon Deacons +3.5 (pending) | -106 | pending |  |
 | 2026-12-31 | Nebraska Cornhuskers +2.5 (win) | -113 | win | $+88.50 |
 | 2026-12-31 | USC Trojans +6 (loss) | -108 | loss | $-100.00 |
@@ -189,13 +189,13 @@ no_ticket: 24, ticket: 13, skip: 8
 
 Every qualifying leg as a $100 straight bet at its best-available price (break-even 52.4% at -110). Includes legs the daily cap or the price floor kept off the placed bets above.
 
-- Singles: 121 (58-57-4 W-L-P, 2 pending)
-- Staked $11,900, profit $-420.04, ROI -3.5%
+- Singles: 121 (58-58-4 W-L-P, 1 pending)
+- Staked $12,000, profit $-520.04, ROI -4.3%
 
 | Date | Pick | Matchup | Price | Signals | Result | P/L |
 |---|---|---|---|---|---|---|
 | 2027-01-01 | Wake Forest Demon Deacons +3.5 | Texas Longhorns @ Wake Forest Demon Deacons | -106 | S6 | pending |  |
-| 2027-01-01 | Iowa Hawkeyes +10.5 | Iowa Hawkeyes @ Notre Dame Fighting Irish | -102 | S6 | pending |  |
+| 2027-01-01 | Iowa Hawkeyes +10.5 | Iowa Hawkeyes @ Notre Dame Fighting Irish | -102 | S6 | loss | $-100.00 |
 | 2026-12-31 | USC Trojans +6 | USC Trojans @ Ole Miss Rebels | -108 | S6 | loss | $-100.00 |
 | 2026-12-31 | Nebraska Cornhuskers +2.5 | Florida Gators @ Nebraska Cornhuskers | -113 | S6 | win | $+88.50 |
 | 2026-12-30 | Penn State Nittany Lions +2 | Penn State Nittany Lions @ Kentucky Wildcats | -110 | S6 | win | $+90.91 |
@@ -232,7 +232,7 @@ Every leg the engine found qualifying, on the ticket or not, graded at its best-
 | Signal | Legs | W-L-P | Win % | vs 52.4% |
 |---|---|---|---|---|
 | S5 | 4 | 2-1-1 | 66.7% | +19.0 pts |
-| S6 | 117 | 56-56-3 | 50.0% | +2.4 pts |
+| S6 | 117 | 56-57-3 | 49.6% | +1.9 pts |
 
 ### Decisions
 
